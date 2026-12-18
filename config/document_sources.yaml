@@ -1,0 +1,52 @@
+collection:
+  name: "Python Standard Library Documentation"
+  publisher: "Python Software Foundation"
+  base_url: "https://docs.python.org"
+  language: "en"
+  format: "html"
+
+versions:
+  - "3.11"
+  - "3.14"
+
+modules:
+  - name: "multiprocessing"
+    topic: "Process-based parallelism"
+    path: "library/multiprocessing.html"
+
+  - name: "concurrent_futures"
+    topic: "Concurrent execution"
+    path: "library/concurrent.futures.html"
+
+  - name: "pathlib"
+    topic: "Object-oriented filesystem paths"
+    path: "library/pathlib.html"
+
+  - name: "queue"
+    topic: "Synchronized queues"
+    path: "library/queue.html"
+
+  - name: "tempfile"
+    topic: "Temporary files and directories"
+    path: "library/tempfile.html"
+
+  - name: "asyncio_task"
+    topic: "Asynchronous programming"
+    path: "library/asyncio-task.html"
+
+  - name: "sqlite3"
+    topic: "SQLite database interface"
+    path: "library/sqlite3.html"
+
+  - name: "typing"
+    topic: "Type hints and annotations"
+    path: "library/typing.html"
+
+download:
+  timeout_seconds: 60
+  max_retries: 3
+  delay_seconds: 1
+  minimum_file_size_bytes: 5000
+  output_directory: "data/raw"
+  manifest_file: "data/raw/manifest.json"
+  expected_document_count: 16

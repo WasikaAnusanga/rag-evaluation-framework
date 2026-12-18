@@ -1,0 +1,9 @@
+﻿split,category,questions,evidence_groups,questions_with_evidence
+test,fully_answerable,15,16,15
+test,partially_answerable,15,15,15
+test,unanswerable,15,0,0
+test,conflicting,15,31,15
+dev,fully_answerable,3,3,3
+dev,partially_answerable,3,3,3
+dev,unanswerable,3,0,0
+dev,conflicting,3,6,3

@@ -1,0 +1,15 @@
+{
+  "split": "dev",
+  "run_id": "dev-live",
+  "input_hashes": {
+    "data/evaluation/development_questions.jsonl": "ecd68be9c31587ae92e61a1aafc6cf3ee9fcc8987904745534aa305901266b69",
+    "data/processed/document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "outputs/rag_runs/dev-live/manifest.json": "7febf9a408e700ef25286999e0d9126bb3844312a3f96f53823c152a8140c0fd",
+    "outputs/rag_runs/dev-live/responses.jsonl": "e95c13f9cce6fb235b0a80d6e5970229b4619eabdc3cf2a7bf0ce99a18b6358b",
+    "outputs/rag_runs/dev-live/summary.csv": "edef0e637a06918ca6faf957a0ad3b1a32277913830e7c89aba21687b6e6519f",
+    "config/retrieval_config.json": "425dedbfecb9dcc2e0d234277465a6e1935dfb786473567542360593c046741c"
+  },
+  "review_packet_sha256": "36b89685327d62a242370f5514b2787141dcdd54393542fdda51ac91c16fbf2b",
+  "questions": 12,
+  "final_test_loaded": false
+}

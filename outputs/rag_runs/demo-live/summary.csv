@@ -1,0 +1,2 @@
+question_id,category,outcome,transport_status,contract_pass,response_status,source_count,context_words,evidence_coverage_at_k,complete_evidence_at_k,retrieval_ms,generation_ms,total_latency_ms,attempts,prompt_tokens,candidate_tokens,thought_tokens,total_tokens
+demo,,success,success,True,answered,10,1638,,,14176.228400086984,1631.4723999239504,15808.677000110038,1,4399,69,,4468

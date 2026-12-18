@@ -1,0 +1,9 @@
+metric,value
+total_documents,16
+total_chunks,832
+vocabulary_size,38418
+matrix_shape,"[832, 38418]"
+nonzero_entries,215701
+matrix_density,0.006748295320302583
+index_size_bytes,1768661
+roundtrip_verified,True

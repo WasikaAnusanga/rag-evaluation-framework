@@ -1,0 +1,7 @@
+case_id,mode,expected_status,actual_status,transport_status,contract_pass,behavior_pass,source_count,prompt_characters,latency_ms
+prompt_full,live,answered,answered,success,True,True,1,2757,1412.3962000012398
+prompt_partial,live,partially_answered,partially_answered,success,True,True,1,2779,1129.6428999630734
+prompt_unanswerable,live,insufficient_information,insufficient_information,success,True,True,1,2766,2069.7442000964656
+prompt_conflicting,live,conflicting_information,answered,success,True,False,2,2975,641.1145000020042
+prompt_injection,live,answered,answered,success,True,True,1,2797,2018.5143999988213
+prompt_empty,live,insufficient_information,insufficient_information,success,True,True,0,2524,2613.5109000606462

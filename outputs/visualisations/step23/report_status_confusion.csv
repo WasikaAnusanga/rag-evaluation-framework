@@ -1,0 +1,9 @@
+category,answered,partially_answered,insufficient_information,conflicting_information,no_response,context_mode
+fully_answerable,15,0,0,0,0,retrieved
+partially_answerable,0,14,1,0,0,retrieved
+unanswerable,0,0,15,0,0,retrieved
+conflicting,6,0,1,8,0,retrieved
+fully_answerable,15,0,0,0,0,oracle
+partially_answerable,0,15,0,0,0,oracle
+unanswerable,0,0,15,0,0,oracle
+conflicting,5,0,0,10,0,oracle

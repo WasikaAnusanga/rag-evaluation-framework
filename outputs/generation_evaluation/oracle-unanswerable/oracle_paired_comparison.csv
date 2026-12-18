@@ -1,0 +1,16 @@
+﻿question_id,category,retrieved_end_to_end_correctness,retrieved_answer_correctness,retrieved_end_to_end_status_accuracy,retrieved_status_accuracy,retrieved_faithfulness,retrieved_hallucinated_response,retrieved_citation_accuracy,retrieved_context_relevance,retrieved_contract_success,retrieved_parsed_response,retrieved_status,retrieved_outcome,retrieved_source_count,retrieved_context_words,retrieved_evidence_coverage,retrieved_complete_evidence,retrieved_prompt_tokens,oracle_end_to_end_correctness,oracle_answer_correctness,oracle_end_to_end_status_accuracy,oracle_status_accuracy,oracle_faithfulness,oracle_hallucinated_response,oracle_citation_accuracy,oracle_context_relevance,oracle_contract_success,oracle_parsed_response,oracle_status,oracle_outcome,oracle_source_count,oracle_context_words,oracle_evidence_coverage,oracle_complete_evidence,oracle_prompt_tokens,correctness_delta,status_delta
+TU01,unanswerable,1.0,1.0,1,1,,0,,0.0,1,1,insufficient_information,success,10,1653,,,4330,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,604,0.0,0
+TU02,unanswerable,1.0,1.0,1,1,,0,,0.0,1,1,insufficient_information,success,1,183,,,962,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,602,0.0,0
+TU03,unanswerable,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,604,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,604,0.0,0
+TU04,unanswerable,1.0,1.0,1,1,,0,,0.0,1,1,insufficient_information,success,2,400,,,1289,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,602,0.0,0
+TU05,unanswerable,1.0,1.0,1,1,,0,,0.0,1,1,insufficient_information,success,4,800,,,2173,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,600,0.0,0
+TU06,unanswerable,1.0,1.0,1,1,,0,,0.0,1,1,insufficient_information,success,9,1701,,,4136,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,605,0.0,0
+TU07,unanswerable,1.0,1.0,1,1,,0,,0.0,1,1,insufficient_information,success,10,431,,,2255,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,603,0.0,0
+TU08,unanswerable,1.0,1.0,1,1,,0,,0.0,1,1,insufficient_information,success,10,1533,,,4088,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,603,0.0,0
+TU09,unanswerable,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,605,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,605,0.0,0
+TU10,unanswerable,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,604,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,604,0.0,0
+TU11,unanswerable,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,604,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,604,0.0,0
+TU12,unanswerable,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,601,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,601,0.0,0
+TU13,unanswerable,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,601,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,601,0.0,0
+TU14,unanswerable,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,603,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,603,0.0,0
+TU15,unanswerable,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,605,1.0,1.0,1,1,,0,,,1,1,insufficient_information,success,0,0,,,605,0.0,0

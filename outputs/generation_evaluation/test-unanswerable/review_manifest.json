@@ -1,0 +1,16 @@
+{
+  "split": "test",
+  "category": "unanswerable",
+  "run_id": "test-unanswerable",
+  "questions": 15,
+  "final_test_loaded": true,
+  "input_hashes": {
+    "data/evaluation/questions.jsonl": "baee97201d7e85754b910e36c7d8a1dd84ee3a64433b9562fe80c377e056124b",
+    "data/processed/document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "config/heldout_protocol.json": "54ff61d37fe762d4fec11c08b09b76f2974df6dc06580a2baba6a71497de0cba",
+    "outputs/rag_runs/test-unanswerable/manifest.json": "c19ea5e036c1728ef9ad8880b7e5056690e9fbdb891c8cda4ae401f08a374949",
+    "outputs/rag_runs/test-unanswerable/responses.jsonl": "6d3f14e890a2d5f4407b94874f497c95653ff1ffde3d9d1faa04bf93107521d6",
+    "outputs/rag_runs/test-unanswerable/summary.csv": "0b1ee00232a0b3230d339102e31535c65d3b8269c46ecf8ee56a224d2848b6b3"
+  },
+  "review_packet_sha256": "8d17a51a6e26352270254f26a89c4de54da5f40dcd1e9ad9f0c573bcd17517ed"
+}

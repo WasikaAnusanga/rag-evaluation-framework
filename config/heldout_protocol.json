@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "source_development_run": "dev-live",
+  "development_run_sha256": "7febf9a408e700ef25286999e0d9126bb3844312a3f96f53823c152a8140c0fd",
+  "development_metrics_sha256": "c5553e2ac7a0a4b5e5f5f0086d7c830ccf02719767245a69b2e07a3392700e15",
+  "generation_settings": {
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.0,
+    "max_output_tokens": 1024,
+    "max_retries": 3,
+    "timeout_ms": 120000
+  },
+  "prompt_version": "rag-grounded-v2",
+  "input_hashes": {
+    "config/retrieval_config.json": "425dedbfecb9dcc2e0d234277465a6e1935dfb786473567542360593c046741c",
+    "config/settings.yaml": "aa8fd737e8ea5c71fc7e3f4f8c50484f4fa68edca760d2b128dd5a50e0b12ac6",
+    "src/generation/gemini_client.py": "429c51f8c3810acf6b3f6d7f7b0d19755d316723a9e34cd69ef34ca6475ef8e2",
+    "src/generation/rag_prompt.py": "3658ae15e14e5552b6d6751c45dcd1580cf6398ee0794b17dcd0de53c20ffab3",
+    "src/generation/rag_pipeline.py": "3b574c5f3998d20ebcb0da97d2f4ba99b4807295b06d373290fb7c99ca970e55",
+    "src/retrieval/retrieval_optimizer.py": "034830d927f58d4c555fde533a02728284f5adfabdbe066e14b3f78a7d276735",
+    "src/retrieval/tfidf_retriever.py": "1e5665bda98ff4b5eb6df6b5119ce96c06ce4fee5458967584c9ec4ee3cbf244",
+    "src/retrieval/faiss_retriever.py": "6e095fd608e1fd0bfb457720b64e600670c6775babf4fe559a0cce3222a637a4",
+    "src/retrieval/semantic_embedder.py": "271182772ec1d00b30d734269e83d985f144d05794ced036f58433fcbcdaac32",
+    "src/evaluation/retrieval_metrics.py": "024bd1ae52ba9c3dcdce9974965017e4fb4fa48561fe4c5c0130075200711dd1",
+    "scripts/run_rag.py": "ee476e26b8352d22f6ce3e7029a943ca0542fcd3895c6cadb58a530f886d3341",
+    "data/evaluation/development_questions.jsonl": "ecd68be9c31587ae92e61a1aafc6cf3ee9fcc8987904745534aa305901266b69",
+    "src/evaluation/generation_metrics.py": "96f809a33725f67f09bf3d20428ca4f2c551f11df580f7fa7e28cd45c140ac08",
+    "scripts/evaluate_generation.py": "db7d330e15c00958571f74fdce283e1917306795e892213fc11cf5510051b7be",
+    "scripts/evaluate_heldout.py": "bfa0e215c4851bb8975c58dab09ea912ba518b2009ebc620b56d794221a2675c",
+    "data/evaluation/evaluation_manifest.json": "d9c105e6906af8ff990e7c61e104dd9a216a7f9213f88b76e37d9a8434b2413a"
+  },
+  "test_labels_sha256": "baee97201d7e85754b910e36c7d8a1dd84ee3a64433b9562fe80c377e056124b",
+  "corpus_sha256": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+  "categories": [
+    "fully_answerable",
+    "partially_answerable",
+    "unanswerable",
+    "conflicting"
+  ],
+  "questions_per_category": 15,
+  "scoring": "Step 16 rubric and metrics unchanged; no tuning after test access; preserve failed requests"
+}

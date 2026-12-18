@@ -1,0 +1,16 @@
+Metric,Value
+Total source documents,16
+Total indexed documents,16
+Total source blocks,7059
+Total chunks,832
+Unique chunk IDs,832
+Duplicate chunk IDs,0
+Empty chunks,0
+Oversized chunks,0
+Orphan chunks,0
+Missing required metadata,0
+Invalid overlap records,0
+Chunks without citations,0
+Incompletely covered source blocks,0
+Source evidence coverage (%),100.0
+Chunk checksum valid,True

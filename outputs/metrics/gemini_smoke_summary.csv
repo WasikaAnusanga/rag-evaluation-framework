@@ -1,0 +1,3 @@
+case_id,request_id,status,behavior_pass,latency_ms,attempts,prompt_token_count,candidates_token_count,thoughts_token_count,cached_content_token_count,total_token_count
+smoke_answerable,15e35a190f134e17ace68409754063af,success,True,1619.6883000666276,1,83,38,,,121
+smoke_unanswerable,121869e2f1f14f7bb234c3f972e00745,success,True,26215.90039995499,1,82,36,,,118

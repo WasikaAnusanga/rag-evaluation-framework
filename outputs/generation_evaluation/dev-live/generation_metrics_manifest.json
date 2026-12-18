@@ -1,0 +1,22 @@
+{
+  "split": "dev",
+  "run_id": "dev-live",
+  "questions": 12,
+  "final_test_loaded": false,
+  "input_hashes": {
+    "data/evaluation/development_questions.jsonl": "ecd68be9c31587ae92e61a1aafc6cf3ee9fcc8987904745534aa305901266b69",
+    "data/processed/document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "outputs/rag_runs/dev-live/manifest.json": "7febf9a408e700ef25286999e0d9126bb3844312a3f96f53823c152a8140c0fd",
+    "outputs/rag_runs/dev-live/responses.jsonl": "e95c13f9cce6fb235b0a80d6e5970229b4619eabdc3cf2a7bf0ce99a18b6358b",
+    "outputs/rag_runs/dev-live/summary.csv": "edef0e637a06918ca6faf957a0ad3b1a32277913830e7c89aba21687b6e6519f",
+    "config/retrieval_config.json": "425dedbfecb9dcc2e0d234277465a6e1935dfb786473567542360593c046741c"
+  },
+  "scoring": "manual atomic claims and rubric; raw parsed responses; end-to-end scores penalize non-success outcomes; undefined metrics excluded",
+  "output_hashes": {
+    "generation_per_question.csv": "1c4a2d72615181a7d789cca0b56b4156f6201f773f4445b6572954c9720814b1",
+    "generation_summary.csv": "f740b2caff0c29e2f67b2d0f2efe59b8004d9e70011a676dc8724e2d9c2d90de",
+    "generation_status_confusion.csv": "5f5bbbeb064eb1acaa2815caf80313a3feedbb98d46147e51ab71ea34c14d2fb",
+    "generation_claim_audit.jsonl": "444013c7d8e2af98e56f720c5ef5f2d16638a71d946db97dede8645ae45a3e72",
+    "generation_review.csv": "e78cd5bf0b0e7df622709e5de8c2ff76aee7af9e8b4b46901e93170d9ccd402b"
+  }
+}

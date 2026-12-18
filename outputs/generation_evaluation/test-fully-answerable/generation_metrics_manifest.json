@@ -1,0 +1,24 @@
+{
+  "split": "test",
+  "category": "fully_answerable",
+  "run_id": "test-fully-answerable",
+  "questions": 15,
+  "final_test_loaded": true,
+  "input_hashes": {
+    "data/evaluation/questions.jsonl": "baee97201d7e85754b910e36c7d8a1dd84ee3a64433b9562fe80c377e056124b",
+    "data/processed/document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "config/heldout_protocol.json": "54ff61d37fe762d4fec11c08b09b76f2974df6dc06580a2baba6a71497de0cba",
+    "outputs/rag_runs/test-fully-answerable/manifest.json": "3dd593695866af16b8a92ee0b3610c9ee47a1147123f06ea58cce0251edd076b",
+    "outputs/rag_runs/test-fully-answerable/responses.jsonl": "01fb852dfe956d63d69a14002f1749a8fb92e6b2077a8c8efef2683ad3b2db92",
+    "outputs/rag_runs/test-fully-answerable/summary.csv": "88b2f0abecd345171cd3a13da2a2be36f96785753745087570d6e71415657113"
+  },
+  "output_hashes": {
+    "generation_per_question.csv": "de93a2352e5bb384ab699e6b6a7ba5fd74260971223d8a1a1e9a28a7c2a65b27",
+    "generation_summary.csv": "5800771589c474a74e566a615f5161321e545000453b6d352f0fb1b97d1f0bc0",
+    "generation_status_confusion.csv": "355cb22ea6e89b4d9761b73dd6e7953e197e72300763db81bcaf49b465fc6e67",
+    "retrieval_per_question.csv": "88f36ef6d9b79b28b9a390b9a672c687f488bce9683f17a09347005966c14dc7",
+    "generation_claim_audit.jsonl": "b79a764a827fc43e3b0339fd503a9427c6854c7c82a90c5e914d33a35d8f7823",
+    "generation_review.csv": "3d488d60ae612e5fcb4088e08c9dca199f6f3bebb9af6bb6cb6f60bbd72859f7"
+  },
+  "scoring": "Unchanged Step 16 rubric; AI-assisted or human annotations require reviewer verification"
+}

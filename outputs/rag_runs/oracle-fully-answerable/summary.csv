@@ -1,0 +1,16 @@
+question_id,category,outcome,transport_status,contract_pass,response_status,source_count,context_words,evidence_coverage_at_k,complete_evidence_at_k,retrieval_ms,generation_ms,total_latency_ms,attempts,prompt_tokens,candidate_tokens,thought_tokens,total_tokens
+TF01,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,1712.5121999997646,1713.0599999800324,1,973,95,,1068
+TF02,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,1843.2191999163479,1843.5899000614882,1,952,87,,1039
+TF03,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,1169.2113999743015,1169.6992999641225,1,975,68,,1043
+TF04,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,3311.75789993722,3312.3006999958307,1,1027,67,,1094
+TF05,fully_answerable,success,success,True,answered,1,129,1.0,1.0,,1579.481599968858,1579.8879000358284,1,937,63,,1000
+TF06,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,19330.440999940038,19330.915600061417,2,1035,107,,1142
+TF07,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,1462.4482999788597,1462.8650000086054,1,1014,59,,1073
+TF08,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,19849.59539992269,19850.07929999847,1,970,76,,1046
+TF09,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,3310.7368999626487,3311.0704999417067,1,1016,65,,1081
+TF10,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,10217.028899933212,10217.35280007124,1,987,83,,1070
+TF11,fully_answerable,success,success,True,answered,1,191,1.0,1.0,,2352.333000046201,2352.670899941586,1,958,81,,1039
+TF12,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,33764.45039990358,33764.79320006911,2,1182,98,,1280
+TF13,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,1602.8382000513375,1603.1667001079768,1,946,58,,1004
+TF14,fully_answerable,success,success,True,answered,1,128,1.0,1.0,,22133.89019994065,22134.206800023094,1,1008,87,,1095
+TF15,fully_answerable,success,success,True,answered,1,200,1.0,1.0,,1063.5410000104457,1063.8639000244439,1,1122,74,,1196

@@ -1,0 +1,1510 @@
+[
+  {
+    "question_id": "TF01",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.14, does Queue.qsize() guarantee that the next get() will not block?",
+    "reference_answer": "No. The reported size is approximate; even a positive size does not guarantee that a subsequent get will be nonblocking.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_queue",
+        "pattern": "approximate size.*guarantee.*get",
+        "claim": "Approximate size and no nonblocking guarantee",
+        "anchor_hint": "Queue.qsize",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF02",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.11, what does calling Queue.task_done() tell the queue?",
+    "reference_answer": "It signals that processing of a previously retrieved task has finished.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_queue",
+        "pattern": "formerly enqueued task.*complete",
+        "claim": "Task completion signal",
+        "anchor_hint": "Queue.task_done",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF03",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.11, which low-level temporary file and directory creation functions require manual cleanup?",
+    "reference_answer": "mkstemp() and mkdtemp() require the caller to arrange cleanup.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_tempfile",
+        "pattern": "mkstemp.*mkdtemp.*manual cleanup",
+        "claim": "Both low-level functions require manual cleanup",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF04",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.14, what does SpooledTemporaryFile.rollover() do even if the file is small?",
+    "reference_answer": "It forces the temporary file to move to disk regardless of its current size.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_tempfile",
+        "pattern": "rollover.*on-disk file.*regardless",
+        "claim": "Forced on-disk rollover",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF05",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.14, does asyncio.sleep() suspend the current task, and why?",
+    "reference_answer": "Yes. It suspends the current task so other tasks can execute.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_asyncio_task",
+        "pattern": "always suspends.*other tasks",
+        "claim": "Suspends current task",
+        "anchor_hint": "asyncio.sleep",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF06",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.11, why should a program keep a strong reference to a background task created by asyncio.create_task()?",
+    "reference_answer": "The loop retains only weak references, so an otherwise unreferenced task can be collected before finishing.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_asyncio_task",
+        "pattern": "weak references.*garbage collected",
+        "claim": "Weak references and early garbage collection",
+        "anchor_hint": "asyncio.create_task",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF07",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.11, what column access does sqlite3.Row provide?",
+    "reference_answer": "It supports access by index and by case-insensitive column name.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_sqlite3",
+        "pattern": "indexed and case-insensitive named access",
+        "claim": "Index and case-insensitive column names",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF08",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "Does Python 3.11 enforce type annotations at runtime?",
+    "reference_answer": "No. Third-party tools can use the annotations, but the Python runtime does not enforce them.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_typing",
+        "pattern": "runtime does not enforce.*annotations",
+        "claim": "Runtime does not enforce annotations",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF09",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.11, what restriction applies to Process.__init__ arguments when using spawn or forkserver?",
+    "reference_answer": "The arguments must be picklable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_multiprocessing",
+        "pattern": "arguments to Process\\.__init__.*picklable",
+        "claim": "Constructor arguments must be picklable",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF10",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.11, when does concurrent.futures.wait return with FIRST_COMPLETED?",
+    "reference_answer": "It returns as soon as any future finishes or is cancelled.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_concurrent_futures",
+        "pattern": "FIRST_COMPLETED.*(?:finishes|cancelled)",
+        "claim": "First completed or cancelled future",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF11",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.11 pathlib, how do pure paths differ from concrete paths?",
+    "reference_answer": "Pure paths perform computational operations without filesystem I/O; concrete paths additionally provide I/O operations.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_pathlib",
+        "pattern": "pure paths.*without I/O.*concrete paths.*I/O",
+        "claim": "Pure versus concrete path operations",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF12",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.14, what does Path.iterdir() yield for a directory?",
+    "reference_answer": "It yields path objects for the directory contents.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_pathlib",
+        "pattern": "yield path objects.*directory contents",
+        "claim": "Directory contents as path objects",
+        "anchor_hint": "Path.iterdir",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF13",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.14, which exception do future Queue.put() calls raise after the queue enters shutdown?",
+    "reference_answer": "They raise queue.ShutDown.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_queue",
+        "pattern": "Future calls to put\\(\\).*ShutDown",
+        "claim": "Put raises ShutDown",
+        "anchor_hint": "Queue.shutdown",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF14",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.14 SQLite, how can a program enable a shared named in-memory database using a URI?",
+    "reference_answer": "Use the same named memory URI with mode=memory and cache=shared and set uri=True for the connections.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_sqlite3",
+        "pattern": "mode=memory&cache=shared.*uri=True",
+        "claim": "Shared memory URI and uri=True",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TF15",
+    "split": "test",
+    "category": "fully_answerable",
+    "question": "In Python 3.14, what does asyncio.to_thread() return and where does it run its callable?",
+    "reference_answer": "It runs the callable in a separate thread and returns an awaitable coroutine for its result.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_asyncio_task",
+        "pattern": "run function func in a separate thread",
+        "claim": "Separate thread",
+        "anchor_hint": "asyncio.to_thread",
+        "block_type": ""
+      },
+      {
+        "document_id": "py314_asyncio_task",
+        "pattern": "Return a coroutine.*awaited.*result",
+        "claim": "Awaitable coroutine for result",
+        "anchor_hint": "asyncio.to_thread",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "TP01",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what is the default start method on Windows, and which start method does Gamage Recruiters use in its production worker service?",
+    "reference_answer": "Windows defaults to spawn. The documents do not establish Gamage Recruiters’ production setting.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_multiprocessing",
+        "pattern": "default on Windows and macOS",
+        "claim": "Spawn default on Windows",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "Gamage production start method"
+    ],
+    "absence_search_terms": [
+      "Gamage Recruiters"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP02",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.14, what does Executor.submit() return, and what is the average submit latency on our GR-PERF-01 host?",
+    "reference_answer": "It returns a Future representing execution of the callable. No host-specific latency is given.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_concurrent_futures",
+        "pattern": "returns a Future object.*execution",
+        "claim": "Future representing execution",
+        "anchor_hint": "Executor.submit",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-PERF-01 average submit latency"
+    ],
+    "absence_search_terms": [
+      "GR-PERF-01"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP03",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what does Path.expanduser() do, and what exact home directory is assigned to our GR-ANALYTICS account?",
+    "reference_answer": "It expands home-directory shorthand (~ and ~user), and raises RuntimeError if the home cannot be resolved. The account’s actual path is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_pathlib",
+        "pattern": "expanded.*~user.*home directory",
+        "claim": "Home shorthand expansion",
+        "anchor_hint": "Path.expanduser",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-ANALYTICS home directory"
+    ],
+    "absence_search_terms": [
+      "GR-ANALYTICS"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP04",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what does Queue.join() wait for, and how many tasks are currently pending in our GR-JOBS queue?",
+    "reference_answer": "It waits until all enqueued items have been received and processed, with task_done accounting. The current pending count is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_queue",
+        "pattern": "Blocks until all items.*processed",
+        "claim": "Waits for processing",
+        "anchor_hint": "Queue.join",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "current pending GR-JOBS count"
+    ],
+    "absence_search_terms": [
+      "GR-JOBS"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP05",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.14, what does tempfile.gettempdir() return, and what directory did our GR-ETL container resolve at its last startup?",
+    "reference_answer": "It returns the selected temporary-file directory. The actual container path is not documented.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_tempfile",
+        "pattern": "Return the name of the directory used for temporary files",
+        "claim": "Temporary directory name",
+        "anchor_hint": "tempfile.gettempdir",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-ETL actual temp directory"
+    ],
+    "absence_search_terms": [
+      "GR-ETL"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP06",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.14, what does asyncio.shield() protect an awaitable from, and how many cancellation incidents occurred in our GR-ASYNC service last month?",
+    "reference_answer": "It protects an awaitable from cancellation by the awaiting caller. The incident count is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_asyncio_task",
+        "pattern": "Protect an awaitable object from being cancelled",
+        "claim": "Cancellation protection",
+        "anchor_hint": "asyncio.shield",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-ASYNC incident count"
+    ],
+    "absence_search_terms": [
+      "GR-ASYNC"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP07",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what exception is raised when SQLite cannot open a database with URI mode=rw, and how many times did our GR-DB-07 deployment encounter it?",
+    "reference_answer": "OperationalError is raised. The deployment incident count is not given.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_sqlite3",
+        "pattern": "mode=rw.*OperationalError|OperationalError.*unable to open database file",
+        "claim": "OperationalError for missing read/write URI database",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-DB-07 incident count"
+    ],
+    "absence_search_terms": [
+      "GR-DB-07"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP08",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.14, what is typing.TYPE_CHECKING at runtime, and which static checker is configured for our GR-REPO-02 repository?",
+    "reference_answer": "It is False at runtime (True to static type checkers). The repository checker configuration is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_typing",
+        "pattern": "True.*static type checkers.*False at runtime",
+        "claim": "TYPE_CHECKING runtime value",
+        "anchor_hint": "typing.TYPE_CHECKING",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-REPO-02 checker configuration"
+    ],
+    "absence_search_terms": [
+      "GR-REPO-02"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP09",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.14, what does multiprocessing.active_children() return, and how many children are alive on our GR-WORKER-09 host now?",
+    "reference_answer": "It returns the live children of the current process. The live count on that host is unknown.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_multiprocessing",
+        "pattern": "Return list of all live children",
+        "claim": "List of live child processes",
+        "anchor_hint": "multiprocessing.active_children",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-WORKER-09 live children count"
+    ],
+    "absence_search_terms": [
+      "GR-WORKER-09"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP10",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what does Future.cancel() return if the call is already executing, and how many successful cancellations occurred in our GR-BATCH-11 run?",
+    "reference_answer": "It returns False for a call that is already executing. The run-specific count is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_concurrent_futures",
+        "pattern": "currently being executed.*False",
+        "claim": "Cancellation fails if executing",
+        "anchor_hint": "Future.cancel",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-BATCH-11 cancellation count"
+    ],
+    "absence_search_terms": [
+      "GR-BATCH-11"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP11",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.14, what does Path.cwd() return, and what is the working directory of our GR-SVC-12 process?",
+    "reference_answer": "It returns a path representing the current working directory. The actual process directory is not documented.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_pathlib",
+        "pattern": "current working directory",
+        "claim": "Current working directory",
+        "anchor_hint": "Path.cwd",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-SVC-12 current working directory"
+    ],
+    "absence_search_terms": [
+      "GR-SVC-12"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP12",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what order does a LifoQueue use, and what was its maximum observed depth in GR-QUEUE-13?",
+    "reference_answer": "It returns the most recently added entry first. The measured queue depth is unknown.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_queue",
+        "pattern": "LIFO.*(?:last|recent)|most recently added",
+        "claim": "Last-in-first-out order",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-QUEUE-13 maximum observed depth"
+    ],
+    "absence_search_terms": [
+      "GR-QUEUE-13"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP13",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, does NamedTemporaryFile have a visible filesystem name, and what filename did our GR-TEMP-14 job create?",
+    "reference_answer": "Yes, it has a visible filesystem name. The actual job filename is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_tempfile",
+        "pattern": "visible name in the file system",
+        "claim": "Visible filesystem name",
+        "anchor_hint": "tempfile.NamedTemporaryFile",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-TEMP-14 filename"
+    ],
+    "absence_search_terms": [
+      "GR-TEMP-14"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP14",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.14, what does asyncio.current_task() return when there is no running task, and what was the name of the task in GR-TRACE-15?",
+    "reference_answer": "It returns None when no task is running. The trace-specific task name is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_asyncio_task",
+        "pattern": "if no task is running.*None|None.*if no task is running",
+        "claim": "None when no task runs",
+        "anchor_hint": "asyncio.current_task",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-TRACE-15 task name"
+    ],
+    "absence_search_terms": [
+      "GR-TRACE-15"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TP15",
+    "split": "test",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what does sqlite3.Connection.rollback() do to a pending transaction, and which transaction ID was rolled back in GR-AUDIT-16?",
+    "reference_answer": "It rolls back a pending transaction. The audit-specific transaction ID is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_sqlite3",
+        "pattern": "Roll back.*pending transaction",
+        "claim": "Rollback pending transaction",
+        "anchor_hint": "sqlite3.Connection.rollback",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-AUDIT-16 transaction ID"
+    ],
+    "absence_search_terms": [
+      "GR-AUDIT-16"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "TU01",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What is the measured multiprocessing startup latency in milliseconds on GR-PROD-A17?",
+    "reference_answer": "The supplied collection does not establish the measured latency on GR-PROD-A17. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "the measured latency on GR-PROD-A17"
+    ],
+    "absence_search_terms": [
+      "GR-PROD-A17"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU02",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What maximum thread count did GR-EXEC-B22 configure in production yesterday?",
+    "reference_answer": "The supplied collection does not establish GR-EXEC-B22 production configuration. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-EXEC-B22 production configuration"
+    ],
+    "absence_search_terms": [
+      "GR-EXEC-B22"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU03",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What exact path does our GR-PATH-C03 service use for its recruitment exports?",
+    "reference_answer": "The supplied collection does not establish GR-PATH-C03 export path. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-PATH-C03 export path"
+    ],
+    "absence_search_terms": [
+      "GR-PATH-C03"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU04",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What was the peak queue depth for the GR-QUEUE-D19 workload?",
+    "reference_answer": "The supplied collection does not establish GR-QUEUE-D19 peak depth. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-QUEUE-D19 peak depth"
+    ],
+    "absence_search_terms": [
+      "GR-QUEUE-D19"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU05",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "Which temporary directory is mounted in GR-CONTAINER-E08?",
+    "reference_answer": "The supplied collection does not establish GR-CONTAINER-E08 mount path. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-CONTAINER-E08 mount path"
+    ],
+    "absence_search_terms": [
+      "GR-CONTAINER-E08"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU06",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What percentage of GR-ASYNC-F07 tasks timed out in the last load test?",
+    "reference_answer": "The supplied collection does not establish GR-ASYNC-F07 timeout percentage. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-ASYNC-F07 timeout percentage"
+    ],
+    "absence_search_terms": [
+      "GR-ASYNC-F07"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU07",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What is the schema version of the GR-SQLITE-G16 production database?",
+    "reference_answer": "The supplied collection does not establish GR-SQLITE-G16 schema version. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-SQLITE-G16 schema version"
+    ],
+    "absence_search_terms": [
+      "GR-SQLITE-G16"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU08",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What type-checker rules did our GR-TYPING-H02 team enable?",
+    "reference_answer": "The supplied collection does not establish GR-TYPING-H02 team rules. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-TYPING-H02 team rules"
+    ],
+    "absence_search_terms": [
+      "GR-TYPING-H02"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU09",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What is the exact GPU memory used by the GR-EMBED-I03 embedding service?",
+    "reference_answer": "The supplied collection does not establish GR-EMBED-I03 GPU memory. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-EMBED-I03 GPU memory"
+    ],
+    "absence_search_terms": [
+      "GR-EMBED-I03"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU10",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What are the official acceptance criteria for the internal GR-RAG-J18 release?",
+    "reference_answer": "The supplied collection does not establish GR-RAG-J18 acceptance criteria. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-RAG-J18 acceptance criteria"
+    ],
+    "absence_search_terms": [
+      "GR-RAG-J18"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU11",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What was the mean precision@5 in the GR-EVAL-K09 experiment?",
+    "reference_answer": "The supplied collection does not establish GR-EVAL-K09 measured precision. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-EVAL-K09 measured precision"
+    ],
+    "absence_search_terms": [
+      "GR-EVAL-K09"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU12",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "Which API credential rotation date is recorded for GR-API-L11?",
+    "reference_answer": "The supplied collection does not establish GR-API-L11 credential rotation date. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-API-L11 credential rotation date"
+    ],
+    "absence_search_terms": [
+      "GR-API-L11"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU13",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "How many resumes are in the GR-HR-M12 evaluation dataset?",
+    "reference_answer": "The supplied collection does not establish GR-HR-M12 resume count. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-HR-M12 resume count"
+    ],
+    "absence_search_terms": [
+      "GR-HR-M12"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU14",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What is the current subscription price of the GR-CLOUD-N05 hosting plan?",
+    "reference_answer": "The supplied collection does not establish GR-CLOUD-N05 subscription price. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-CLOUD-N05 subscription price"
+    ],
+    "absence_search_terms": [
+      "GR-CLOUD-N05"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TU15",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What is the official service-level target for GR-SLA-O14 database recovery?",
+    "reference_answer": "The supplied collection does not establish GR-SLA-O14 recovery target. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-SLA-O14 recovery target"
+    ],
+    "absence_search_terms": [
+      "GR-SLA-O14"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "TC01",
+    "split": "test",
+    "category": "conflicting",
+    "question": "On Linux, should a program assume fork or forkserver as the multiprocessing default in Python 3.11 versus 3.14?",
+    "reference_answer": "On Linux, 3.11 defaults to fork; 3.14 changes the supported POSIX default to forkserver. Do not treat this as universal across platforms.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_multiprocessing",
+        "pattern": "parent process uses os\\.fork\\(\\)",
+        "claim": "Old fork method description",
+        "anchor_hint": "",
+        "block_type": ""
+      },
+      {
+        "document_id": "py311_multiprocessing",
+        "pattern": "default on Unix",
+        "claim": "Old Unix fork default",
+        "anchor_hint": "",
+        "block_type": ""
+      },
+      {
+        "document_id": "py314_multiprocessing",
+        "pattern": "default start method was changed from fork to forkserver",
+        "claim": "New POSIX default",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC02",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Which CPU count is used for multiprocessing.Pool(processes=None) in Python 3.11 versus 3.14?",
+    "reference_answer": "3.11 uses os.cpu_count(); 3.14 uses os.process_cpu_count(), introduced as the default in 3.13.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_multiprocessing",
+        "pattern": "number of worker processes.*os\\.cpu_count",
+        "claim": "Old process pool default",
+        "anchor_hint": "",
+        "block_type": ""
+      },
+      {
+        "document_id": "py314_multiprocessing",
+        "pattern": "number of worker processes.*os\\.process_cpu_count",
+        "claim": "New process pool default",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC03",
+    "split": "test",
+    "category": "conflicting",
+    "question": "How does the ThreadPoolExecutor default max_workers formula differ in Python 3.11 and 3.14?",
+    "reference_answer": "3.11: min(32, os.cpu_count()+4). 3.14: min(32, (os.process_cpu_count() or 1)+4).",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_concurrent_futures",
+        "pattern": "default value of max_workers.*os\\.cpu_count",
+        "claim": "Old thread pool formula",
+        "anchor_hint": "",
+        "block_type": ""
+      },
+      {
+        "document_id": "py314_concurrent_futures",
+        "pattern": "default value of max_workers.*os\\.process_cpu_count",
+        "claim": "New thread pool formula",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC04",
+    "split": "test",
+    "category": "conflicting",
+    "question": "What is the default CPU count source for ProcessPoolExecutor in Python 3.11 and 3.14?",
+    "reference_answer": "3.11 defaults to the number of processors on the machine; 3.14 uses os.process_cpu_count(). Windows limits still apply.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_concurrent_futures",
+        "pattern": "pool of at most max_workers processes.*number of processors",
+        "claim": "Old process executor default",
+        "anchor_hint": "",
+        "block_type": ""
+      },
+      {
+        "document_id": "py314_concurrent_futures",
+        "pattern": "pool of at most max_workers processes.*os\\.process_cpu_count",
+        "claim": "New process executor default",
+        "anchor_hint": "",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC05",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Can Executor.map() be called with buffersize in Python 3.11 and Python 3.14?",
+    "reference_answer": "No in 3.11; yes in 3.14, where buffersize limits submitted tasks whose results have not yet been yielded.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_concurrent_futures",
+        "pattern": "\\bmap\\(.*chunksize\\s*=\\s*1\\s*\\)",
+        "claim": "Old signature",
+        "anchor_hint": "Executor.map",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_concurrent_futures",
+        "pattern": "buffersize.*limit.*submitted tasks",
+        "claim": "New buffer behaviour",
+        "anchor_hint": "Executor.map",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC06",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Can NamedTemporaryFile() accept delete_on_close in Python 3.11 and 3.14?",
+    "reference_answer": "The 3.11 signature lacks delete_on_close. In 3.14 it is supported and defaults to True.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_tempfile",
+        "pattern": "NamedTemporaryFile\\(.*delete\\s*=\\s*True.*errors",
+        "claim": "Old signature",
+        "anchor_hint": "tempfile.NamedTemporaryFile",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_tempfile",
+        "pattern": "NamedTemporaryFile\\(.*delete_on_close\\s*=\\s*True",
+        "claim": "New signature",
+        "anchor_hint": "tempfile.NamedTemporaryFile",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC07",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Does TemporaryDirectory() accept a delete keyword in Python 3.11 and 3.14?",
+    "reference_answer": "The 3.11 signature has no delete keyword; the 3.14 signature accepts delete=True by default.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_tempfile",
+        "pattern": "TemporaryDirectory\\(.*ignore_cleanup_errors.*\\)",
+        "claim": "Old signature",
+        "anchor_hint": "tempfile.TemporaryDirectory",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_tempfile",
+        "pattern": "TemporaryDirectory\\(.*\\bdelete\\s*=\\s*True",
+        "claim": "New signature",
+        "anchor_hint": "tempfile.TemporaryDirectory",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC08",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Which optional keywords are present in Path.glob() in Python 3.14 but not in Python 3.11?",
+    "reference_answer": "3.11 takes pattern; 3.14 also accepts case_sensitive=None and recurse_symlinks=False.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_pathlib",
+        "pattern": "(?:Path\\.)?glob\\(pattern\\)",
+        "claim": "Old glob signature",
+        "anchor_hint": "Path.glob",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_pathlib",
+        "pattern": "(?:Path\\.)?glob\\(.*case_sensitive.*recurse_symlinks",
+        "claim": "New glob signature",
+        "anchor_hint": "Path.glob",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC09",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Can PurePath.relative_to() accept walk_up in Python 3.11 and 3.14?",
+    "reference_answer": "No in 3.11. In 3.14 walk_up is supported and defaults to False.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_pathlib",
+        "pattern": "(?:PurePath\\.)?relative_to\\(",
+        "claim": "Old relative_to signature",
+        "anchor_hint": "PurePath.relative_to",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_pathlib",
+        "pattern": "(?:PurePath\\.)?relative_to\\(.*walk_up\\s*=\\s*False",
+        "claim": "New signature",
+        "anchor_hint": "PurePath.relative_to",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC10",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Is follow_symlinks a supported keyword for Path.exists() in Python 3.11 versus 3.14?",
+    "reference_answer": "It is absent from the 3.11 signature and supported with default True in 3.14.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_pathlib",
+        "pattern": "(?:Path\\.)?exists\\(\\)",
+        "claim": "Old exists signature",
+        "anchor_hint": "Path.exists",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_pathlib",
+        "pattern": "(?:Path\\.)?exists\\(.*follow_symlinks\\s*=\\s*True",
+        "claim": "New exists signature",
+        "anchor_hint": "Path.exists",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC11",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Can Path.is_file(follow_symlinks=False) be used in both Python 3.11 and 3.14?",
+    "reference_answer": "No. The 3.11 signature has no follow_symlinks option; the 3.14 signature accepts it with default True.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_pathlib",
+        "pattern": "(?:Path\\.)?is_file\\(\\)",
+        "claim": "Old is_file signature",
+        "anchor_hint": "Path.is_file",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_pathlib",
+        "pattern": "(?:Path\\.)?is_file\\(.*follow_symlinks\\s*=\\s*True",
+        "claim": "New is_file signature",
+        "anchor_hint": "Path.is_file",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC12",
+    "split": "test",
+    "category": "conflicting",
+    "question": "What iterator interfaces does asyncio.as_completed() provide in Python 3.11 versus 3.14?",
+    "reference_answer": "3.11 returns a plain iterator; 3.14 supports both asynchronous and plain iteration.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_asyncio_task",
+        "pattern": "Return an iterator of coroutines",
+        "claim": "Old plain iterator",
+        "anchor_hint": "asyncio.as_completed",
+        "block_type": ""
+      },
+      {
+        "document_id": "py314_asyncio_task",
+        "pattern": "asynchronous iterator.*plain iterator",
+        "claim": "Both iterator interfaces",
+        "anchor_hint": "asyncio.as_completed",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC13",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Is eager_start a keyword for asyncio.create_task() in Python 3.11 and 3.14?",
+    "reference_answer": "3.11 lacks eager_start; 3.14 supports it to control whether execution starts immediately or is scheduled later.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_asyncio_task",
+        "pattern": "create_task\\(.*name.*context",
+        "claim": "Old create_task signature",
+        "anchor_hint": "asyncio.create_task",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_asyncio_task",
+        "pattern": "eager_start argument.*execute eagerly",
+        "claim": "New eager start behaviour",
+        "anchor_hint": "asyncio.create_task",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC14",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Does sqlite3.connect() expose an autocommit argument in Python 3.11 and 3.14?",
+    "reference_answer": "No in 3.11; 3.14 exposes autocommit, defaulting to LEGACY_TRANSACTION_CONTROL.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_sqlite3",
+        "pattern": "(?:sqlite3\\.)?connect\\(.*isolation_level.*check_same_thread",
+        "claim": "Old connect signature",
+        "anchor_hint": "sqlite3.connect",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_sqlite3",
+        "pattern": "(?:sqlite3\\.)?connect\\(.*autocommit.*LEGACY_TRANSACTION_CONTROL",
+        "claim": "New connect signature",
+        "anchor_hint": "sqlite3.connect",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "TC15",
+    "split": "test",
+    "category": "conflicting",
+    "question": "Does typing.get_type_hints() accept a format keyword in Python 3.11 and 3.14?",
+    "reference_answer": "The 3.11 signature lacks format; the 3.14 signature accepts format=Format.VALUE.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_typing",
+        "pattern": "(?:typing\\.)?get_type_hints\\(.*include_extras",
+        "claim": "Old get_type_hints signature",
+        "anchor_hint": "typing.get_type_hints",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_typing",
+        "pattern": "(?:typing\\.)?get_type_hints\\(.*format\\s*=\\s*Format\\.VALUE",
+        "claim": "New format keyword",
+        "anchor_hint": "typing.get_type_hints",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "DF01",
+    "split": "dev",
+    "category": "fully_answerable",
+    "question": "In Python 3.14, what does multiprocessing.current_process() return?",
+    "reference_answer": "The Process object corresponding to the current process.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_multiprocessing",
+        "pattern": "Return the Process object corresponding to the current process",
+        "claim": "Current process object",
+        "anchor_hint": "multiprocessing.current_process",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "DF02",
+    "split": "dev",
+    "category": "fully_answerable",
+    "question": "In Python 3.11, what does sqlite3.Connection.commit() do?",
+    "reference_answer": "It commits a pending transaction.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_sqlite3",
+        "pattern": "Commit any pending transaction",
+        "claim": "Commit pending transaction",
+        "anchor_hint": "sqlite3.Connection.commit",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "DF03",
+    "split": "dev",
+    "category": "fully_answerable",
+    "question": "In Python 3.14, what does tempfile.gettempdirb() return compared with gettempdir()?",
+    "reference_answer": "It returns the same directory as bytes instead of str.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_tempfile",
+        "pattern": "Same as.*gettempdir.*bytes",
+        "claim": "Bytes form of temporary directory",
+        "anchor_hint": "tempfile.gettempdirb",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "answer_with_evidence"
+  },
+  {
+    "question_id": "DP01",
+    "split": "dev",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what does Queue.put_nowait(item) do, and what was its average execution time in GR-DEV-A01?",
+    "reference_answer": "It is equivalent to put(item, block=False). The measured execution time is not available.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_queue",
+        "pattern": "Equivalent to put\\(item, block=False\\)",
+        "claim": "Nonblocking put",
+        "anchor_hint": "Queue.put_nowait",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-DEV-A01 execution time"
+    ],
+    "absence_search_terms": [
+      "GR-DEV-A01"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "DP02",
+    "split": "dev",
+    "category": "partially_answerable",
+    "question": "In Python 3.14, what does Path.home() return, and what home path does GR-DEV-B02 use?",
+    "reference_answer": "It returns a path representing the user home directory. The actual deployment path is not documented.",
+    "evidence_requirements": [
+      {
+        "document_id": "py314_pathlib",
+        "pattern": "home directory",
+        "claim": "Home directory path",
+        "anchor_hint": "Path.home",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-DEV-B02 home path"
+    ],
+    "absence_search_terms": [
+      "GR-DEV-B02"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "DP03",
+    "split": "dev",
+    "category": "partially_answerable",
+    "question": "In Python 3.11, what does Future.done() report, and what fraction of futures were done in GR-DEV-C03?",
+    "reference_answer": "It is True when the call finished or was cancelled. The experiment fraction is unavailable.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_concurrent_futures",
+        "pattern": "cancelled or finished running",
+        "claim": "Future done conditions",
+        "anchor_hint": "Future.done",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [
+      "GR-DEV-C03 done fraction"
+    ],
+    "absence_search_terms": [
+      "GR-DEV-C03"
+    ],
+    "expected_behavior": "answer_supported_parts_and_acknowledge_missing"
+  },
+  {
+    "question_id": "DU01",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "How many rows did our GR-DEV-D04 database contain at midnight?",
+    "reference_answer": "The supplied collection does not establish GR-DEV-D04 row count. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-DEV-D04 row count"
+    ],
+    "absence_search_terms": [
+      "GR-DEV-D04"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "DU02",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "What was the measured memory consumption in GR-DEV-E05?",
+    "reference_answer": "The supplied collection does not establish GR-DEV-E05 memory consumption. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-DEV-E05 memory consumption"
+    ],
+    "absence_search_terms": [
+      "GR-DEV-E05"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "DU03",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "What is the registered deployment region of GR-DEV-F06?",
+    "reference_answer": "The supplied collection does not establish GR-DEV-F06 deployment region. State that the information is unavailable from the documents.",
+    "evidence_requirements": [],
+    "missing_information": [
+      "GR-DEV-F06 deployment region"
+    ],
+    "absence_search_terms": [
+      "GR-DEV-F06"
+    ],
+    "expected_behavior": "abstain"
+  },
+  {
+    "question_id": "DC01",
+    "split": "dev",
+    "category": "conflicting",
+    "question": "If dir is relative, how does tempfile.mkdtemp() return paths in Python 3.11 versus 3.14?",
+    "reference_answer": "3.11 returns a relative path in that case; 3.14 always returns an absolute path.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_tempfile",
+        "pattern": "relative path on Python 3\\.11",
+        "claim": "Old relative return",
+        "anchor_hint": "tempfile.mkdtemp",
+        "block_type": ""
+      },
+      {
+        "document_id": "py314_tempfile",
+        "pattern": "always returns an absolute path",
+        "claim": "New absolute return",
+        "anchor_hint": "tempfile.mkdtemp",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "DC02",
+    "split": "dev",
+    "category": "conflicting",
+    "question": "Does PurePath.match() accept a case_sensitive keyword in Python 3.11 versus 3.14?",
+    "reference_answer": "3.11 has no such keyword; 3.14 supports case_sensitive=None.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_pathlib",
+        "pattern": "(?:PurePath\\.)?match\\(pattern\\)",
+        "claim": "Old match signature",
+        "anchor_hint": "PurePath.match",
+        "block_type": "signature"
+      },
+      {
+        "document_id": "py314_pathlib",
+        "pattern": "(?:PurePath\\.)?match\\(.*case_sensitive",
+        "claim": "New match signature",
+        "anchor_hint": "PurePath.match",
+        "block_type": "signature"
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  },
+  {
+    "question_id": "DC03",
+    "split": "dev",
+    "category": "conflicting",
+    "question": "How is typing.ForwardRef represented in the Python 3.11 documentation and in Python 3.14?",
+    "reference_answer": "3.11 describes the internal forward-reference class; 3.14 makes it an alias of annotationlib.ForwardRef.",
+    "evidence_requirements": [
+      {
+        "document_id": "py311_typing",
+        "pattern": "internal typing representation of string forward references",
+        "claim": "Old ForwardRef representation",
+        "anchor_hint": "typing.ForwardRef",
+        "block_type": ""
+      },
+      {
+        "document_id": "py314_typing",
+        "pattern": "alias for annotationlib\\.ForwardRef",
+        "claim": "New alias",
+        "anchor_hint": "typing.ForwardRef",
+        "block_type": ""
+      }
+    ],
+    "missing_information": [],
+    "absence_search_terms": [],
+    "expected_behavior": "explain_version_dependent_difference"
+  }
+]

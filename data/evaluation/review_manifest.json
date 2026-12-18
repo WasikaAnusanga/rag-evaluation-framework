@@ -1,0 +1,14 @@
+{
+  "fingerprints": {
+    "question_specs.json": "4bd1796fb72d5a26dd0559bc3a7124452f41d74779097c2ac429fc4283d0bf31",
+    "document_blocks.jsonl": "039f53634f12eeac9d270b8af5df1416374dee20f0800da24133fb92cee72b44",
+    "document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "cleaned_documents.jsonl": "f9385ead1b42d86ec947be025bec473dc91e33bc846d1d5b023da141b8c0c420"
+  },
+  "status": "pending_human_review",
+  "questions": 72,
+  "evidence_groups": 74,
+  "initially_unresolved_groups": [
+    "TP11_g01"
+  ]
+}

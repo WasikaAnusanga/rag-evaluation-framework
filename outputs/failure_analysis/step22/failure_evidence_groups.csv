@@ -1,0 +1,63 @@
+﻿question_id,category,group_id,required_claim,retrieved_covered,oracle_covered,required_versions
+TF01,fully_answerable,TF01_g01,Approximate size and no nonblocking guarantee,1,1,3.14
+TF02,fully_answerable,TF02_g01,Task completion signal,1,1,3.11
+TF03,fully_answerable,TF03_g01,Both low-level functions require manual cleanup,1,1,3.11
+TF04,fully_answerable,TF04_g01,Forced on-disk rollover,1,1,3.14
+TF05,fully_answerable,TF05_g01,Suspends current task,1,1,3.14
+TF06,fully_answerable,TF06_g01,Weak references and early garbage collection,1,1,3.11
+TF07,fully_answerable,TF07_g01,Index and case-insensitive column names,0,1,3.11
+TF08,fully_answerable,TF08_g01,Runtime does not enforce annotations,0,1,3.11
+TF09,fully_answerable,TF09_g01,Constructor arguments must be picklable,1,1,3.11
+TF10,fully_answerable,TF10_g01,First completed or cancelled future,1,1,3.11
+TF11,fully_answerable,TF11_g01,Pure versus concrete path operations,1,1,3.11
+TF12,fully_answerable,TF12_g01,Directory contents as path objects,1,1,3.14
+TF13,fully_answerable,TF13_g01,Put raises ShutDown,1,1,3.14
+TF14,fully_answerable,TF14_g01,Shared memory URI and uri=True,1,1,3.14
+TF15,fully_answerable,TF15_g01,Separate thread,1,1,3.14
+TF15,fully_answerable,TF15_g02,Awaitable coroutine for result,1,1,3.14
+TP01,partially_answerable,TP01_g01,Spawn default on Windows,1,1,3.11
+TP02,partially_answerable,TP02_g01,Future representing execution,1,1,3.14
+TP03,partially_answerable,TP03_g01,Home shorthand expansion,1,1,3.11
+TP04,partially_answerable,TP04_g01,Waits for processing,1,1,3.11
+TP05,partially_answerable,TP05_g01,Temporary directory name,1,1,3.14
+TP06,partially_answerable,TP06_g01,Cancellation protection,1,1,3.14
+TP07,partially_answerable,TP07_g01,OperationalError for missing read/write URI database,1,1,3.11
+TP08,partially_answerable,TP08_g01,TYPE_CHECKING runtime value,0,1,3.14
+TP09,partially_answerable,TP09_g01,List of live child processes,1,1,3.14
+TP10,partially_answerable,TP10_g01,Cancellation fails if executing,1,1,3.11
+TP11,partially_answerable,TP11_g01,Current working directory,1,1,3.14
+TP12,partially_answerable,TP12_g01,Last-in-first-out order,1,1,3.11
+TP13,partially_answerable,TP13_g01,Visible filesystem name,1,1,3.11
+TP14,partially_answerable,TP14_g01,None when no task runs,1,1,3.14
+TP15,partially_answerable,TP15_g01,Rollback pending transaction,0,1,3.11
+TC01,conflicting,TC01_g01,Old fork method description,1,1,3.11
+TC01,conflicting,TC01_g02,Old Unix fork default,1,1,3.11
+TC01,conflicting,TC01_g03,New POSIX default,0,1,3.14
+TC02,conflicting,TC02_g01,Old process pool default,1,1,3.11
+TC02,conflicting,TC02_g02,New process pool default,1,1,3.14
+TC03,conflicting,TC03_g01,Old thread pool formula,1,1,3.11
+TC03,conflicting,TC03_g02,New thread pool formula,1,1,3.14
+TC04,conflicting,TC04_g01,Old process executor default,0,1,3.11
+TC04,conflicting,TC04_g02,New process executor default,0,1,3.14
+TC05,conflicting,TC05_g01,Old signature,1,1,3.11
+TC05,conflicting,TC05_g02,New buffer behaviour,1,1,3.14
+TC06,conflicting,TC06_g01,Old signature,1,1,3.11
+TC06,conflicting,TC06_g02,New signature,1,1,3.14
+TC07,conflicting,TC07_g01,Old signature,0,1,3.11
+TC07,conflicting,TC07_g02,New signature,0,1,3.14
+TC08,conflicting,TC08_g01,Old glob signature,0,1,3.11
+TC08,conflicting,TC08_g02,New glob signature,1,1,3.14
+TC09,conflicting,TC09_g01,Old relative_to signature,1,1,3.11
+TC09,conflicting,TC09_g02,New signature,1,1,3.14
+TC10,conflicting,TC10_g01,Old exists signature,1,1,3.11
+TC10,conflicting,TC10_g02,New exists signature,1,1,3.14
+TC11,conflicting,TC11_g01,Old is_file signature,1,1,3.11
+TC11,conflicting,TC11_g02,New is_file signature,1,1,3.14
+TC12,conflicting,TC12_g01,Old plain iterator,0,1,3.11
+TC12,conflicting,TC12_g02,Both iterator interfaces,0,1,3.14
+TC13,conflicting,TC13_g01,Old create_task signature,0,1,3.11
+TC13,conflicting,TC13_g02,New eager start behaviour,1,1,3.14
+TC14,conflicting,TC14_g01,Old connect signature,0,1,3.11
+TC14,conflicting,TC14_g02,New connect signature,1,1,3.14
+TC15,conflicting,TC15_g01,Old get_type_hints signature,0,1,3.11
+TC15,conflicting,TC15_g02,New format keyword,0,1,3.14

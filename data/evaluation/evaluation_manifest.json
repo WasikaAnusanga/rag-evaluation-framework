@@ -1,0 +1,21 @@
+{
+  "status": "reviewed",
+  "test_questions": 60,
+  "development_questions": 12,
+  "fingerprints": {
+    "question_specs.json": "4bd1796fb72d5a26dd0559bc3a7124452f41d74779097c2ac429fc4283d0bf31",
+    "document_blocks.jsonl": "039f53634f12eeac9d270b8af5df1416374dee20f0800da24133fb92cee72b44",
+    "document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "cleaned_documents.jsonl": "f9385ead1b42d86ec947be025bec473dc91e33bc846d1d5b023da141b8c0c420"
+  },
+  "review_hashes": {
+    "evidence_review.csv": "411241908a8c5d7a8d6f546e0bff8c07f0dcccc372d5597b9530bdd9a6d68314",
+    "question_review.csv": "814bf854d82f9b7789b7515e830de543ecfbe738a29d9978ec32d48ab208691e"
+  },
+  "output_hashes": {
+    "questions.jsonl": "baee97201d7e85754b910e36c7d8a1dd84ee3a64433b9562fe80c377e056124b",
+    "development_questions.jsonl": "ecd68be9c31587ae92e61a1aafc6cf3ee9fcc8987904745534aa305901266b69"
+  },
+  "qrels_definition": "Evidence-overlap chunk labels and supporting document labels; not exhaustive corpus relevance judgments. All evidence groups are required; alternatives within a group are OR. Unanswerable cases have empty qrels.",
+  "conflict_scope": "Version-dependent differences, including changed defaults and API availability; not unresolved same-version contradictions."
+}

@@ -1,0 +1,16 @@
+﻿question_id,category,k,has_answer,returned_chunks,unique_documents,relevant_chunks_total,relevant_chunks_retrieved,relevant_documents_total,relevant_documents_retrieved,precision_at_k,recall_at_k,mrr_at_k,hit_rate_at_k,document_precision_at_k,document_recall_at_k,document_mrr_at_k,document_hit_rate_at_k,evidence_groups_total,evidence_groups_covered,evidence_coverage_at_k,complete_evidence_at_k,missing_evidence_groups,retrieved_chunk_ids,retrieved_document_ids,matched_document_ids,no_answer_context_returned,top_score
+TU01,unanswerable,10,False,10,3,0,0,0,0,,,,,,,,,0,0,,,[],"['py311_multiprocessing_c00078', 'py314_concurrent_futures_c00015', 'py311_multiprocessing_c00032', 'py314_multiprocessing_c00007', 'py314_multiprocessing_c00038', 'py314_multiprocessing_c00088', 'py311_multiprocessing_c00033', 'py314_multiprocessing_c00027', 'py314_multiprocessing_c00039', 'py311_multiprocessing_c00071']","['py311_multiprocessing', 'py314_concurrent_futures', 'py314_multiprocessing']",[],1.0,0.4649597406387329
+TU02,unanswerable,10,False,1,1,0,0,0,0,,,,,,,,,0,0,,,[],['py314_concurrent_futures_c00007'],['py314_concurrent_futures'],[],1.0,0.4179691970348358
+TU03,unanswerable,10,False,0,0,0,0,0,0,,,,,,,,,0,0,,,[],[],[],[],0.0,
+TU04,unanswerable,10,False,2,2,0,0,0,0,,,,,,,,,0,0,,,[],"['py314_queue_c00002', 'py311_queue_c00002']","['py314_queue', 'py311_queue']",[],1.0,0.4344274401664734
+TU05,unanswerable,10,False,4,2,0,0,0,0,,,,,,,,,0,0,,,[],"['py314_tempfile_c00013', 'py311_tempfile_c00010', 'py314_tempfile_c00012', 'py311_tempfile_c00009']","['py314_tempfile', 'py311_tempfile']",[],1.0,0.46106207370758057
+TU06,unanswerable,10,False,9,3,0,0,0,0,,,,,,,,,0,0,,,[],"['py314_asyncio_task_c00010', 'py311_asyncio_task_c00021', 'py311_asyncio_task_c00010', 'py314_multiprocessing_c00083', 'py314_asyncio_task_c00024', 'py311_asyncio_task_c00034', 'py314_asyncio_task_c00039', 'py314_asyncio_task_c00042', 'py311_asyncio_task_c00014']","['py314_asyncio_task', 'py311_asyncio_task', 'py314_multiprocessing']",[],1.0,0.4360477924346924
+TU07,unanswerable,10,False,10,2,0,0,0,0,,,,,,,,,0,0,,,[],"['py314_sqlite3_c00071', 'py314_sqlite3_c00047', 'py311_sqlite3_c00063', 'py314_sqlite3_c00017', 'py314_sqlite3_c00054', 'py314_sqlite3_c00053', 'py311_sqlite3_c00041', 'py311_sqlite3_c00001', 'py314_sqlite3_c00008', 'py311_sqlite3_c00048']","['py314_sqlite3', 'py311_sqlite3']",[],1.0,0.5260433554649353
+TU08,unanswerable,10,False,10,2,0,0,0,0,,,,,,,,,0,0,,,[],"['py311_typing_c00066', 'py314_typing_c00084', 'py311_typing_c00039', 'py311_typing_c00059', 'py311_typing_c00002', 'py314_typing_c00002', 'py314_typing_c00050', 'py311_typing_c00003', 'py314_typing_c00074', 'py314_typing_c00086']","['py311_typing', 'py314_typing']",[],1.0,0.5146300196647644
+TU09,unanswerable,10,False,0,0,0,0,0,0,,,,,,,,,0,0,,,[],[],[],[],0.0,
+TU10,unanswerable,10,False,0,0,0,0,0,0,,,,,,,,,0,0,,,[],[],[],[],0.0,
+TU11,unanswerable,10,False,0,0,0,0,0,0,,,,,,,,,0,0,,,[],[],[],[],0.0,
+TU12,unanswerable,10,False,0,0,0,0,0,0,,,,,,,,,0,0,,,[],[],[],[],0.0,
+TU13,unanswerable,10,False,0,0,0,0,0,0,,,,,,,,,0,0,,,[],[],[],[],0.0,
+TU14,unanswerable,10,False,0,0,0,0,0,0,,,,,,,,,0,0,,,[],[],[],[],0.0,
+TU15,unanswerable,10,False,0,0,0,0,0,0,,,,,,,,,0,0,,,[],[],[],[],0.0,

@@ -1,0 +1,16 @@
+question_id,category,outcome,transport_status,contract_pass,response_status,source_count,context_words,evidence_coverage_at_k,complete_evidence_at_k,retrieval_ms,generation_ms,total_latency_ms,attempts,prompt_tokens,candidate_tokens,thought_tokens,total_tokens
+TU01,unanswerable,success,success,True,insufficient_information,0,0,,,,1711.781100020744,1712.0867999037728,1,604,73,,677
+TU02,unanswerable,success,success,True,insufficient_information,0,0,,,,1699.4275999022648,1699.7710999567062,1,602,67,,669
+TU03,unanswerable,success,success,True,insufficient_information,0,0,,,,1912.3270000563934,1912.750400020741,1,604,75,,679
+TU04,unanswerable,success,success,True,insufficient_information,0,0,,,,3324.889300041832,3325.2680000150576,1,602,77,,679
+TU05,unanswerable,success,success,True,insufficient_information,0,0,,,,3469.249499961734,3469.676599954255,1,600,75,,675
+TU06,unanswerable,success,success,True,insufficient_information,0,0,,,,1512.4689999502152,1512.9193000029773,1,605,84,,689
+TU07,unanswerable,success,success,True,insufficient_information,0,0,,,,1122.787999920547,1123.5883999615908,1,603,71,,674
+TU08,unanswerable,success,success,True,insufficient_information,0,0,,,,913.9499999582767,914.331000065431,1,603,83,,686
+TU09,unanswerable,success,success,True,insufficient_information,0,0,,,,1311.8586000055075,1312.2366999741644,1,605,75,,680
+TU10,unanswerable,success,success,True,insufficient_information,0,0,,,,2528.0111000174657,2528.4240000182763,1,604,81,,685
+TU11,unanswerable,success,success,True,insufficient_information,0,0,,,,1179.365499992855,1179.7504000132903,1,604,73,,677
+TU12,unanswerable,success,success,True,insufficient_information,0,0,,,,3263.9975000638515,3264.3787999404594,1,601,77,,678
+TU13,unanswerable,success,success,True,insufficient_information,0,0,,,,2054.3247000314295,2054.6665999572724,1,601,74,,675
+TU14,unanswerable,success,success,True,insufficient_information,0,0,,,,2861.690500052646,2862.056599929929,1,603,70,,673
+TU15,unanswerable,success,success,True,insufficient_information,0,0,,,,3020.182100008242,3020.53470001556,2,605,83,,688

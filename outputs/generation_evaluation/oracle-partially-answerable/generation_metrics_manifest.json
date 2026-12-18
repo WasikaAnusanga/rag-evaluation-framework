@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "category": "partially_answerable",
+  "context_mode": "oracle",
+  "questions": 15,
+  "input_hashes": {
+    "config/oracle_protocol.json": "7bfb00db24a14c6f68c3325fa470aefa5f0eee1dccd04f60eb56942c0a6a86c6",
+    "outputs/rag_runs/oracle-partially-answerable/manifest.json": "e1e66013daa10aecc20246a4adfd6294e707e95800840f4c6a2369bf8c8ed945",
+    "outputs/rag_runs/oracle-partially-answerable/responses.jsonl": "76d721b14a144795dcb40a6f0bff8cfaaef5c347c47d848cf5ce7b2cf9ff1fcb",
+    "outputs/rag_runs/oracle-partially-answerable/summary.csv": "0b53d754e5d35a4b901ed143f0d77c7eb478a4cd1d6b769e81f421e79205feb8"
+  },
+  "output_hashes": {
+    "generation_review.csv": "4fba5d1b41cf467e57c0564bf1ba334efc05ec43ed5f9dfe435691f0df946caa",
+    "generation_per_question.csv": "f5e6ea8273069a9a88c5db308040abf4d871c83dc1efdf09b3be4bdb3c49deac",
+    "generation_summary.csv": "e3c32da7aefca8d15d3cfd565605eaa5465b3be3d93c6f8b5dac37bb604ac63c",
+    "oracle_paired_comparison.csv": "66c4309921fe49390e2138f17f579b73d829e0709ba568930223d3ea31d12d9b",
+    "generation_claim_audit.jsonl": "164f94f5fab72a7c984ca3d8ce1538eda886053ef281a6d512b40e0d2de5d752"
+  }
+}

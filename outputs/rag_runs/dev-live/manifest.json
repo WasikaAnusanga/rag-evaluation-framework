@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "mode": "live",
+  "prompt_version": "rag-grounded-v2",
+  "generation_settings": {
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.0,
+    "max_output_tokens": 1024,
+    "max_retries": 3,
+    "timeout_ms": 120000
+  },
+  "input_hashes": {
+    "config/retrieval_config.json": "425dedbfecb9dcc2e0d234277465a6e1935dfb786473567542360593c046741c",
+    "config/settings.yaml": "aa8fd737e8ea5c71fc7e3f4f8c50484f4fa68edca760d2b128dd5a50e0b12ac6",
+    "src/generation/gemini_client.py": "429c51f8c3810acf6b3f6d7f7b0d19755d316723a9e34cd69ef34ca6475ef8e2",
+    "src/generation/rag_prompt.py": "3658ae15e14e5552b6d6751c45dcd1580cf6398ee0794b17dcd0de53c20ffab3",
+    "src/generation/rag_pipeline.py": "3b574c5f3998d20ebcb0da97d2f4ba99b4807295b06d373290fb7c99ca970e55",
+    "src/retrieval/retrieval_optimizer.py": "034830d927f58d4c555fde533a02728284f5adfabdbe066e14b3f78a7d276735",
+    "src/retrieval/tfidf_retriever.py": "1e5665bda98ff4b5eb6df6b5119ce96c06ce4fee5458967584c9ec4ee3cbf244",
+    "src/retrieval/faiss_retriever.py": "6e095fd608e1fd0bfb457720b64e600670c6775babf4fe559a0cce3222a637a4",
+    "src/retrieval/semantic_embedder.py": "271182772ec1d00b30d734269e83d985f144d05794ced036f58433fcbcdaac32",
+    "src/evaluation/retrieval_metrics.py": "024bd1ae52ba9c3dcdce9974965017e4fb4fa48561fe4c5c0130075200711dd1",
+    "scripts/run_rag.py": "ee476e26b8352d22f6ce3e7029a943ca0542fcd3895c6cadb58a530f886d3341",
+    "data/evaluation/development_questions.jsonl": "ecd68be9c31587ae92e61a1aafc6cf3ee9fcc8987904745534aa305901266b69"
+  },
+  "evaluation_split": "dev",
+  "final_test_loaded": false,
+  "planned_questions": 12,
+  "recorded_questions": 12,
+  "completed": true,
+  "outcome_counts": {
+    "success": 12
+  },
+  "responses_sha256": "e95c13f9cce6fb235b0a80d6e5970229b4619eabdc3cf2a7bf0ce99a18b6358b",
+  "summary_sha256": "edef0e637a06918ca6faf957a0ad3b1a32277913830e7c89aba21687b6e6519f"
+}

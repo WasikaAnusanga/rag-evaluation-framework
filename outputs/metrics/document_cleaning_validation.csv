@@ -1,0 +1,17 @@
+document_id,non_empty_text,raw_integrity_preserved,cleaned_checksum_valid,version_preserved,source_preserved,block_count_valid,block_order_valid,block_text_valid,block_metadata_valid,reconstruction_valid,headings_preserved,word_count_valid,all_checks_passed
+py311_multiprocessing,True,True,True,True,True,True,True,True,True,True,True,True,True
+py311_concurrent_futures,True,True,True,True,True,True,True,True,True,True,True,True,True
+py311_pathlib,True,True,True,True,True,True,True,True,True,True,True,True,True
+py311_queue,True,True,True,True,True,True,True,True,True,True,True,True,True
+py311_tempfile,True,True,True,True,True,True,True,True,True,True,True,True,True
+py311_asyncio_task,True,True,True,True,True,True,True,True,True,True,True,True,True
+py311_sqlite3,True,True,True,True,True,True,True,True,True,True,True,True,True
+py311_typing,True,True,True,True,True,True,True,True,True,True,True,True,True
+py314_multiprocessing,True,True,True,True,True,True,True,True,True,True,True,True,True
+py314_concurrent_futures,True,True,True,True,True,True,True,True,True,True,True,True,True
+py314_pathlib,True,True,True,True,True,True,True,True,True,True,True,True,True
+py314_queue,True,True,True,True,True,True,True,True,True,True,True,True,True
+py314_tempfile,True,True,True,True,True,True,True,True,True,True,True,True,True
+py314_asyncio_task,True,True,True,True,True,True,True,True,True,True,True,True,True
+py314_sqlite3,True,True,True,True,True,True,True,True,True,True,True,True,True
+py314_typing,True,True,True,True,True,True,True,True,True,True,True,True,True

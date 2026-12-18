@@ -1,0 +1,7 @@
+Metric,Value
+Original source words,117987.0
+Total words across chunks,140067.0
+Repeated words due to overlap,22080.0
+Overlap-induced redundancy (%),18.71
+Word storage expansion ratio,1.1871
+Source evidence coverage (%),100.0

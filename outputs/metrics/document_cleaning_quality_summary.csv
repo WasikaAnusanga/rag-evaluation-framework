@@ -1,0 +1,17 @@
+Metric,Value
+Total cleaned documents,16.0
+Total content blocks,7059.0
+Total words,117987.0
+Total code blocks,765.0
+Total signatures,1178.0
+Total notice blocks,1162.0
+Total heading blocks,280.0
+Duplicate document IDs,0.0
+Duplicate block IDs,0.0
+Empty content blocks,0.0
+Orphan content blocks,0.0
+Missing required document metadata,0.0
+Missing required block metadata,0.0
+Documents passing all validation checks,16.0
+Overall size reduction (%),77.39
+Validation success rate (%),100.0

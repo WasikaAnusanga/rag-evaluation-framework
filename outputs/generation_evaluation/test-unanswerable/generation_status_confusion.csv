@@ -1,0 +1,6 @@
+﻿expected_status,actual_status,count
+insufficient_information,answered,0
+insufficient_information,partially_answered,0
+insufficient_information,insufficient_information,15
+insufficient_information,conflicting_information,0
+insufficient_information,no_response,0

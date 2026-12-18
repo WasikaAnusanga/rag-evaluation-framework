@@ -1,0 +1,14 @@
+{
+  "split": "test",
+  "category": "fully_answerable",
+  "run_id": "oracle-fully-answerable",
+  "questions": 15,
+  "context_mode": "oracle",
+  "input_hashes": {
+    "config/oracle_protocol.json": "7bfb00db24a14c6f68c3325fa470aefa5f0eee1dccd04f60eb56942c0a6a86c6",
+    "outputs/rag_runs/oracle-fully-answerable/manifest.json": "057ca4c475ba141d2602050bc7c9e376c3ec86868fa3fba59c53117489424e3e",
+    "outputs/rag_runs/oracle-fully-answerable/responses.jsonl": "02e78a9eae9a86a2bbe3a24d7ee2dace2d3e85e5b235c550b468649eaed2c0b0",
+    "outputs/rag_runs/oracle-fully-answerable/summary.csv": "d43ccee5dd14cf11eab05957862f83bda376cbbd2b6fdf639b70307261189170"
+  },
+  "review_packet_sha256": "f635db7697082f17edf2edf98dbed612e140c3caa1df28024366dce2f29e7610"
+}

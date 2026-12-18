@@ -1,0 +1,16 @@
+question_id,category,outcome,transport_status,contract_pass,response_status,source_count,context_words,evidence_coverage_at_k,complete_evidence_at_k,retrieval_ms,generation_ms,total_latency_ms,attempts,prompt_tokens,candidate_tokens,thought_tokens,total_tokens
+TC01,conflicting,success,success,True,answered,2,400,1.0,1.0,,1411.0583000583574,1411.6173000074923,1,1305,78,,1383
+TC02,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,1248.697799979709,1249.3740000063553,1,1296,108,,1404
+TC03,conflicting,success,success,True,answered,2,264,1.0,1.0,,2685.907499981113,2686.4389000693336,1,1157,118,,1275
+TC04,conflicting,success,success,True,answered,4,800,1.0,1.0,,1439.7460999898612,1440.4289999511093,1,1986,121,,2107
+TC05,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,1337.5871001044288,1338.1748999236152,1,1414,136,,1550
+TC06,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,1488.5373000288382,1489.1934000188485,1,1410,99,,1509
+TC07,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,2015.6793999485672,2016.3625999120995,1,1347,153,,1500
+TC08,conflicting,success,success,True,answered,2,400,1.0,1.0,,1389.1625000396743,1389.8245000746101,1,1803,88,,1891
+TC09,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,2222.1294000046328,2222.7339999517426,1,1900,116,,2016
+TC10,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,2710.22130001802,2710.6324000051245,1,1698,130,,1828
+TC11,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,3140.585600049235,3141.0294000525028,1,1557,160,,1717
+TC12,conflicting,success,success,True,answered,2,231,1.0,1.0,,2824.846800067462,2825.348100042902,1,1108,106,,1214
+TC13,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,1236.6220999974757,1237.926400033757,1,1412,131,,1543
+TC14,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,2312.177799991332,2312.7673999406397,1,1413,111,,1524
+TC15,conflicting,success,success,True,conflicting_information,2,400,1.0,1.0,,1311.884600087069,1312.4227999942377,1,1453,161,,1614

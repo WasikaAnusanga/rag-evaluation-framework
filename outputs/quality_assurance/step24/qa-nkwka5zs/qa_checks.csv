@@ -1,0 +1,7 @@
+﻿check,status,detail
+Frozen artifact snapshot,PASS,175 files verified
+Dataset split and reviewed label checks,PASS,72 distinct reviewed labels; 12 development and 60 held-out; no exact normalized duplicates.
+Deep paired diagnosis recomputation,PASS,60
+Report tables and 22 image exports,PASS,22
+Offline pytest suite,PASS,148 tests passed
+Frozen artifact preservation,PASS,175 files unchanged

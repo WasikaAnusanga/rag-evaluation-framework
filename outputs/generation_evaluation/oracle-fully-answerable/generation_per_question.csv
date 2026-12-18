@@ -1,0 +1,16 @@
+﻿question_id,category,outcome,expected_status,response_status,parsed_response,contract_success,source_count,relevant_source_count,empty_context,context_relevance,claim_count,supported_claims,unsupported_claims,contradicted_claims,faithfulness,hallucinated_claim_rate,hallucinated_response,answer_correctness,end_to_end_correctness,citation_count,valid_citation_count,supporting_citation_count,citation_validity,citation_accuracy,claim_citation_coverage,status_accuracy,end_to_end_status_accuracy,abstention,abstention_recall,abstention_precision,over_abstention,evidence_coverage_at_k
+TF01,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF02,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF03,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF04,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF05,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF06,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,3,3,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF07,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF08,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF09,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF10,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF11,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,3,3,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF12,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,4,4,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF13,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF14,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TF15,fully_answerable,success,answered,answered,1,1,1,1,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0

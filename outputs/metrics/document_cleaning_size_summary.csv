@@ -1,0 +1,17 @@
+document_id,raw_size_kb,cleaned_size_kb,size_reduction_pct
+py311_multiprocessing,415.63,100.03,75.93
+py311_concurrent_futures,84.69,17.62,79.19
+py311_pathlib,173.98,33.69,80.63
+py311_queue,46.04,8.52,81.5
+py311_tempfile,63.62,14.12,77.81
+py311_asyncio_task,138.22,32.89,76.21
+py311_sqlite3,265.44,60.86,77.07
+py311_typing,424.33,91.62,78.41
+py314_multiprocessing,440.65,109.0,75.26
+py314_concurrent_futures,108.05,25.14,76.73
+py314_pathlib,265.73,56.42,78.77
+py314_queue,54.36,10.11,81.39
+py314_tempfile,73.73,17.33,76.49
+py314_asyncio_task,173.51,42.96,75.24
+py314_sqlite3,306.82,68.73,77.6
+py314_typing,526.6,116.23,77.93

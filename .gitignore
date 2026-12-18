@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated embeddings and indexes
+artifacts/embeddings/*
+artifacts/indexes/*
+*.faiss
+*.npy
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

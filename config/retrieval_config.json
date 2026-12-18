@@ -1,0 +1,52 @@
+{
+  "format_version": 1,
+  "selection_split": "dev",
+  "final_test_loaded": false,
+  "selected_configuration": {
+    "method": "semantic_faiss",
+    "variant_id": "semantic_faiss_f2",
+    "tfidf_min_score": null,
+    "semantic_min_score": 0.4,
+    "rrf_constant": null,
+    "candidate_depth": 10,
+    "top_k": 10,
+    "config_id": "semantic_faiss_f2_k10"
+  },
+  "development_labels_sha256": "ecd68be9c31587ae92e61a1aafc6cf3ee9fcc8987904745534aa305901266b69",
+  "artifact_hashes": {
+    "data/processed/document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "data/processed/chunk_manifest.json": "be1ba8e8f4703cb4f2115759c8a857cc6ce8aa2cb4aed74fe9dab0336d104fa4",
+    "artifacts/indexes/tfidf_index.joblib": "691fc6d3f9c204eae11018794201142ddf8d1f182907a6e12e6d53fbcef69fce",
+    "artifacts/indexes/tfidf_index_manifest.json": "4e134e8321fc1b9afbcab1de56342d6e97e422e172193afb1cd2dd0fc2cbc36a",
+    "artifacts/indexes/semantic_faiss.index": "b68818a7bc1ffbbbbe81f540b8c5334a2aa2dbb162669265d1b44fd790642254",
+    "artifacts/indexes/semantic_faiss_manifest.json": "a3dee3bbd945c2a6cad4681a3fd0b6d4e6fdf2f81b88d04a1767d96b717849e7",
+    "artifacts/embeddings/document_embeddings.npy": "d57e6fbec08dc7492ed25331d08eebffe9568f8030926e9b716e0f3977f40f18",
+    "artifacts/embeddings/embedding_rows.jsonl": "d885cfef060590643e208ab3f9345694a00bfa71b3130e3e7a760b200b775183",
+    "artifacts/embeddings/embedding_manifest.json": "c8820fd27828c6f3561dbcd4424397eabc254d18522516fc9885ff034179906c"
+  },
+  "selection_rule": [
+    "max evidence coverage",
+    "max complete evidence rate",
+    "max precision",
+    "min unanswerable context return rate",
+    "min top_k",
+    "min mean context words",
+    "prefer single retriever",
+    "lexicographic config_id"
+  ],
+  "development_metrics": {
+    "precision_at_k": 0.18888888888888888,
+    "recall_at_k": 0.8888888888888888,
+    "mrr_at_k": 0.7333333333333333,
+    "hit_rate_at_k": 0.8888888888888888,
+    "document_precision_at_k": 0.6481481481481481,
+    "document_recall_at_k": 1.0,
+    "document_mrr_at_k": 0.8888888888888888,
+    "document_hit_rate_at_k": 1.0,
+    "evidence_coverage_at_k": 0.8888888888888888,
+    "complete_evidence_at_k": 0.8888888888888888,
+    "no_answer_context_return_rate": 0.0,
+    "mean_context_words": 1317.0833333333333,
+    "mean_returned_chunks": 7.5
+  }
+}

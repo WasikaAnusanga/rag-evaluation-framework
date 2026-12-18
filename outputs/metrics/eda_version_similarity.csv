@@ -1,0 +1,9 @@
+﻿module,document_311,document_314,tfidf_cosine,exact_block_jaccard,shared_unique_blocks,old_only_unique_blocks,new_only_unique_blocks
+multiprocessing,py311_multiprocessing,py314_multiprocessing,0.9491399678659038,0.7830882352941176,639,67,110
+sqlite3,py311_sqlite3,py314_sqlite3,0.9113377745417011,0.6645669291338583,422,66,147
+queue,py311_queue,py314_queue,0.9100535346018336,0.7764705882352941,66,1,18
+tempfile,py311_tempfile,py314_tempfile,0.8853422448919788,0.6198347107438017,75,12,34
+asyncio_task,py311_asyncio_task,py314_asyncio_task,0.8731418981321443,0.6358695652173914,234,43,91
+typing,py311_typing,py314_typing,0.840836297044851,0.5047210300429185,588,216,361
+concurrent_futures,py311_concurrent_futures,py314_concurrent_futures,0.8273562597520628,0.6033519553072626,108,18,53
+pathlib,py311_pathlib,py314_pathlib,0.7364291902006856,0.4368770764119601,263,89,250

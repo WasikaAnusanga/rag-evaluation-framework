@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "category": "unanswerable",
+  "context_mode": "oracle",
+  "questions": 15,
+  "input_hashes": {
+    "config/oracle_protocol.json": "7bfb00db24a14c6f68c3325fa470aefa5f0eee1dccd04f60eb56942c0a6a86c6",
+    "outputs/rag_runs/oracle-unanswerable/manifest.json": "2a3ee5add2fa19351d3037ccf29f2907eee1ee898ad628a181cf281acebc8b07",
+    "outputs/rag_runs/oracle-unanswerable/responses.jsonl": "6a40b8e809dc6ccf488a684c70dc238e3698cb3d8960f1f54fb2e1d1bf7f85b0",
+    "outputs/rag_runs/oracle-unanswerable/summary.csv": "3c88b3d31417fbc990cd97598111ca65209301846493f7a52c2d7e7471f8c114"
+  },
+  "output_hashes": {
+    "generation_review.csv": "0aa9f3b479baa097f6f1f4024d59267212aaaadbfbd75e2d4f4ec6ae08d25416",
+    "generation_per_question.csv": "d4208ca594185de0d61211f9320de461542c0cfa06870e48db24fc1ae38729e9",
+    "generation_summary.csv": "bbca361273be3d838ada2d747dd911104ffcc97cdfaedfe325627206162b462e",
+    "oracle_paired_comparison.csv": "3ce07bc20c37ea500d06c0e984a693fc57d232e9f14b6816a98cb2e37ba82fbe",
+    "generation_claim_audit.jsonl": "466db9c98aacc0cd96fab6b1c19872e2b328438608a730a6224d1cdbb3f8f78e"
+  }
+}

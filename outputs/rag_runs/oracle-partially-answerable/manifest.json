@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "mode": "live",
+  "evaluation_split": "test",
+  "final_test_loaded": true,
+  "category": "partially_answerable",
+  "context_mode": "oracle",
+  "prompt_version": "rag-grounded-v2",
+  "generation_settings": {
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.0,
+    "max_output_tokens": 1024,
+    "max_retries": 3,
+    "timeout_ms": 120000
+  },
+  "oracle_protocol_sha256": "7bfb00db24a14c6f68c3325fa470aefa5f0eee1dccd04f60eb56942c0a6a86c6",
+  "planned_context_policy": "canonical full chunks; greedy span cover per alternative; choose fewest chunks then words then IDs; union across groups; sorted chunk IDs; no retrieval budget; empty unanswerable control",
+  "planned_questions": 15,
+  "recorded_questions": 15,
+  "completed": true,
+  "outcome_counts": {
+    "success": 15
+  },
+  "responses_sha256": "76d721b14a144795dcb40a6f0bff8cfaaef5c347c47d848cf5ce7b2cf9ff1fcb",
+  "summary_sha256": "0b53d754e5d35a4b901ed143f0d77c7eb478a4cd1d6b769e81f421e79205feb8"
+}

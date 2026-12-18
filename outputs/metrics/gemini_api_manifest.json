@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.0,
+    "max_output_tokens": 1024,
+    "max_retries": 3,
+    "timeout_ms": 120000
+  },
+  "sdk_version": "3.7.0",
+  "planned_cases": 2,
+  "completed_cases": 2,
+  "passed": true,
+  "evaluation_questions_loaded": 0,
+  "responses_sha256": "adbd12196d639ceb91cc90c38e075319335358c3366f60038c2e9059cc4fc17a",
+  "summary_sha256": "4e58fb99957cf3818df4659d83e86ee0e9d3cdf787ff32da62a19ea0a78f166a"
+}

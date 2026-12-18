@@ -1,0 +1,17 @@
+document_id,module,python_version,total_chunks,total_chunk_words,average_chunk_length,minimum_chunk_length,maximum_chunk_length
+py311_asyncio_task,asyncio_task,3.11,35,5572,159.2,15,200
+py311_concurrent_futures,concurrent_futures,3.11,19,2959,155.74,79,200
+py311_multiprocessing,multiprocessing,3.11,104,17823,171.38,12,200
+py311_pathlib,pathlib,3.11,29,5192,179.03,60,200
+py311_queue,queue,3.11,9,1571,174.56,98,200
+py311_sqlite3,sqlite3,3.11,64,10450,163.28,1,200
+py311_tempfile,tempfile,3.11,15,2718,181.2,50,200
+py311_typing,typing,3.11,96,16117,167.89,3,200
+py314_asyncio_task,asyncio_task,3.14,43,7162,166.56,15,200
+py314_concurrent_futures,concurrent_futures,3.14,24,4227,176.12,82,200
+py314_multiprocessing,multiprocessing,3.14,115,19606,170.49,12,200
+py314_pathlib,pathlib,3.14,57,9132,160.21,24,200
+py314_queue,queue,3.14,12,1882,156.83,44,200
+py314_sqlite3,sqlite3,3.14,75,11804,157.39,1,200
+py314_tempfile,tempfile,3.14,18,3341,185.61,50,200
+py314_typing,typing,3.14,117,20511,175.31,3,200

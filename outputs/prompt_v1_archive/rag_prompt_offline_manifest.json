@@ -1,0 +1,97 @@
+{
+  "mode": "offline",
+  "prompt_version": "rag-grounded-v1",
+  "planned_cases": 6,
+  "completed_cases": 6,
+  "passed": true,
+  "evaluation_questions_loaded": 0,
+  "fixture_only": true,
+  "model": null,
+  "system_instruction_sha256": "43bef70e2838828fa623c4835d18bd4f74163f725ecc2128f11193805ba07562",
+  "prompt_module_sha256": "373fb33d750a630dbf7b8b93fadea6109b750c51231de05262aac0e27aae5be3",
+  "schema": {
+    "additionalProperties": false,
+    "properties": {
+      "answer": {
+        "minLength": 1,
+        "title": "Answer",
+        "type": "string"
+      },
+      "status": {
+        "enum": [
+          "answered",
+          "partially_answered",
+          "insufficient_information",
+          "conflicting_information"
+        ],
+        "title": "Status",
+        "type": "string"
+      },
+      "citations": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Citations",
+        "type": "array"
+      },
+      "missing_information": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Missing Information",
+        "type": "array"
+      }
+    },
+    "required": [
+      "answer",
+      "status",
+      "citations",
+      "missing_information"
+    ],
+    "title": "RAGAnswer",
+    "type": "object"
+  },
+  "transport_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "answer": {
+        "title": "Answer",
+        "type": "string"
+      },
+      "status": {
+        "enum": [
+          "answered",
+          "partially_answered",
+          "insufficient_information",
+          "conflicting_information"
+        ],
+        "title": "Status",
+        "type": "string"
+      },
+      "citations": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Citations",
+        "type": "array"
+      },
+      "missing_information": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Missing Information",
+        "type": "array"
+      }
+    },
+    "required": [
+      "answer",
+      "status",
+      "citations",
+      "missing_information"
+    ],
+    "title": "RAGAnswer",
+    "type": "object"
+  },
+  "responses_sha256": "1f94eeba4352cb501ed0f7d3b3ff5219751acb22f4c6aa6988024c06922e0bde",
+  "summary_sha256": "b8fa704db0888fd5a0d9574391c08eb79aa5454d4182a4bf75956a5d67eff36a"
+}

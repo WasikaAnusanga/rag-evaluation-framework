@@ -1,0 +1,14 @@
+{
+  "questions": 60,
+  "oracle_protocol_sha256": "7bfb00db24a14c6f68c3325fa470aefa5f0eee1dccd04f60eb56942c0a6a86c6",
+  "input_hashes": {
+    "outputs/generation_evaluation/oracle-fully-answerable/generation_metrics_manifest.json": "6fb45434ccb09af140d0a47f1026977e1564ef4738f798289f1c899b74e78ea9",
+    "outputs/generation_evaluation/oracle-partially-answerable/generation_metrics_manifest.json": "c8c50f9a5c4ee9c1654a6c40f4355c16f41f56ae92300f879d1724235e54fa97",
+    "outputs/generation_evaluation/oracle-unanswerable/generation_metrics_manifest.json": "5d3f70b0e2914cf77ba8254127a43a4c85cf8220eab996004d60f53b85d67131",
+    "outputs/generation_evaluation/oracle-conflicting/generation_metrics_manifest.json": "df284dc6f36d32af24979c22d966e25ffd6d2e655c3b31c250a0ed2791437f3c"
+  },
+  "output_hashes": {
+    "oracle_paired_comparison.csv": "2ceb0a083097390ad9996fb9abf3fb533efeb5c3ba6c5f51249f485f2dfc14e8",
+    "oracle_summary.csv": "c167848227b6a7140dcca267a66edc795dab091520b42a2a582061ad877c4660"
+  }
+}

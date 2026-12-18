@@ -1,0 +1,48 @@
+project:
+  name: "RAG Evaluation Framework"
+  version: "1.0.0"
+  random_seed: 42
+
+documents:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+chunking:
+  chunk_size: 200
+  chunk_overlap: 40
+  unit: "words"
+
+retrieval:
+  baseline_method: "tfidf"
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  similarity_metric: "cosine"
+  default_top_k: 5
+  evaluation_k:
+    - 1
+    - 3
+    - 5
+    - 10
+
+generation:
+  model: "gemini-3.1-flash-lite"
+  temperature: 0.0
+  max_output_tokens: 1024
+  max_retries: 3
+
+evaluation:
+  dataset_path: "data/evaluation/questions.jsonl"
+  total_questions: 60
+
+  categories:
+    fully_answerable: 15
+    partially_answerable: 15
+    unanswerable: 15
+    conflicting: 15
+
+paths:
+  indexes: "artifacts/indexes"
+  embeddings: "artifacts/embeddings"
+  metrics: "outputs/metrics"
+  predictions: "outputs/predictions"
+  figures: "outputs/figures"
+  failure_analysis: "outputs/failure_analysis"

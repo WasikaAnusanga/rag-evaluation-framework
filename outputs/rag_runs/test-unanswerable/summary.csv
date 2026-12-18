@@ -1,0 +1,16 @@
+question_id,category,outcome,transport_status,contract_pass,response_status,source_count,context_words,evidence_coverage_at_k,complete_evidence_at_k,retrieval_ms,generation_ms,total_latency_ms,attempts,prompt_tokens,candidate_tokens,thought_tokens,total_tokens
+TU01,unanswerable,success,success,True,insufficient_information,10,1653,,,13002.242199960165,1652.9560999479145,14656.232599983923,1,4330,75,,4405
+TU02,unanswerable,success,success,True,insufficient_information,1,183,,,12.248900020495057,1156.1251999810338,1168.7158000422642,1,962,75,,1037
+TU03,unanswerable,success,success,True,insufficient_information,0,0,,,11.711900006048381,973.9375000353903,985.9367999015376,1,604,75,,679
+TU04,unanswerable,success,success,True,insufficient_information,2,400,,,12.90329999756068,87983.60879998654,87996.90690007992,1,1289,71,,1360
+TU05,unanswerable,success,success,True,insufficient_information,4,800,,,32.03110001049936,1462.0772000635043,1494.7457000380382,1,2173,75,,2248
+TU06,unanswerable,success,success,True,insufficient_information,9,1701,,,15.09010000154376,1483.189000049606,1499.199099955149,1,4136,89,,4225
+TU07,unanswerable,success,success,True,insufficient_information,10,431,,,16.605400014668703,1038.01499994006,1055.246900068596,1,2255,73,,2328
+TU08,unanswerable,success,success,True,insufficient_information,10,1533,,,29.275899985805154,6789.36029993929,6819.743899977766,1,4088,86,,4174
+TU09,unanswerable,success,success,True,insufficient_information,0,0,,,16.009300015866756,3448.775300057605,3465.1076999725774,1,605,75,,680
+TU10,unanswerable,success,success,True,insufficient_information,0,0,,,12.39499996881932,967.8993000416085,980.5600999388844,1,604,81,,685
+TU11,unanswerable,success,success,True,insufficient_information,0,0,,,10.123199899680912,1315.629499964416,1325.9959999704733,1,604,73,,677
+TU12,unanswerable,success,success,True,insufficient_information,0,0,,,12.98040000256151,1027.345799957402,1040.772599983029,1,601,77,,678
+TU13,unanswerable,success,success,True,insufficient_information,0,0,,,10.995300021022558,860.3746000444517,871.6342000989243,1,601,74,,675
+TU14,unanswerable,success,success,True,insufficient_information,0,0,,,12.633400037884712,4032.1163000771776,4045.04080011975,1,603,70,,673
+TU15,unanswerable,success,success,True,insufficient_information,0,0,,,14.370199991390109,5192.798199946992,5207.466099993326,2,605,83,,688

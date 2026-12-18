@@ -1,0 +1,5 @@
+metric,reported_sum,reported_attempts,missing_attempts
+usage_prompt_token_count,165.0,2,0
+usage_candidates_token_count,74.0,2,0
+usage_thoughts_token_count,,0,2
+usage_total_token_count,239.0,2,0

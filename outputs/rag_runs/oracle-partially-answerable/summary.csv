@@ -1,0 +1,16 @@
+question_id,category,outcome,transport_status,contract_pass,response_status,source_count,context_words,evidence_coverage_at_k,complete_evidence_at_k,retrieval_ms,generation_ms,total_latency_ms,attempts,prompt_tokens,candidate_tokens,thought_tokens,total_tokens
+TP01,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,2226.827499922365,2227.2124000592157,1,951,94,,1045
+TP02,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,1641.4266999345273,1641.8090999359265,1,1022,97,,1119
+TP03,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,2861.2928999355063,2861.6430000402033,1,1236,121,,1357
+TP04,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,3400.5081000505015,3400.8303999435157,1,963,111,,1074
+TP05,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,31026.95379999932,31027.31410006527,1,1049,144,,1193
+TP06,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,3027.1838000044227,3027.531799976714,1,1030,134,,1164
+TP07,partially_answerable,success,success,True,partially_answered,1,132,1.0,1.0,,2165.971500100568,2166.4519999176264,1,1007,104,,1111
+TP08,partially_answerable,success,success,True,partially_answered,1,158,1.0,1.0,,1167.7471000002697,1168.0975999915972,1,952,98,,1050
+TP09,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,2104.710499988869,2105.0694999285042,1,1075,121,,1196
+TP10,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,1357.501299935393,1357.8348000301048,1,986,97,,1083
+TP11,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,4249.679500004277,4250.041999970563,1,1160,103,,1263
+TP12,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,1489.8668000241742,1490.2093999553472,1,955,93,,1048
+TP13,partially_answerable,success,success,True,partially_answered,2,400,1.0,1.0,,3015.2508999453858,3015.6528999796137,1,1404,108,,1512
+TP14,partially_answerable,success,success,True,partially_answered,1,73,1.0,1.0,,1110.7513000024483,1111.0585000133142,1,852,93,,945
+TP15,partially_answerable,success,success,True,partially_answered,1,200,1.0,1.0,,1180.0890000304207,1180.4254000307992,1,1030,111,,1141

@@ -1,0 +1,12 @@
+Metric,Value
+Total chunks,832.0
+Average chunk length,168.35
+Median chunk length,200.0
+Standard deviation,53.6
+Minimum chunk length,1.0
+Maximum chunk length,200.0
+25th percentile,144.75
+75th percentile,200.0
+Chunks below 50 words,42.0
+Chunks at maximum length,552.0
+Chunks exceeding maximum length,0.0

@@ -1,0 +1,66 @@
+{
+  "package_versions": {
+    "pytest": "9.2.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "faiss-cpu": "1.16.1",
+    "sentence-transformers": "6.3.0",
+    "google-genai": "3.7.0",
+    "pydantic": "2.14.4",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0",
+    "PyYAML": "6.0.4",
+    "python-dotenv": "1.2.4",
+    "streamlit": "1.68.0"
+  },
+  "timestamp_utc": "2026-12-06T14:36:30.171407+00:00",
+  "status": "PASS",
+  "python": "3.13.5",
+  "platform": "Windows",
+  "minimum_tests": 148,
+  "pytest_exit_code": 0,
+  "test_counts": {
+    "total": 156,
+    "passed": 156,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "checks": [
+    {
+      "check": "Frozen artifact snapshot",
+      "status": "PASS",
+      "detail": "175 files verified"
+    },
+    {
+      "check": "Dataset split and reviewed label checks",
+      "status": "PASS",
+      "detail": "72 distinct reviewed labels; 12 development and 60 held-out; no exact normalized duplicates."
+    },
+    {
+      "check": "Deep paired diagnosis recomputation",
+      "status": "PASS",
+      "detail": "60"
+    },
+    {
+      "check": "Report tables and 22 image exports",
+      "status": "PASS",
+      "detail": "22"
+    },
+    {
+      "check": "Offline pytest suite",
+      "status": "PASS",
+      "detail": "156 tests passed"
+    },
+    {
+      "check": "Frozen artifact preservation",
+      "status": "PASS",
+      "detail": "175 files unchanged"
+    }
+  ],
+  "frozen_file_count": 175,
+  "network_policy": "Python socket audit guard in QA and pytest processes; offline model flags; not an OS sandbox.",
+  "limitations": "No new live inference, manual re-annotation, or deployment/security certification."
+}

@@ -1,0 +1,19 @@
+{
+  "total_documents": 16,
+  "total_source_blocks": 7059,
+  "total_chunks": 832,
+  "source_words": 117987,
+  "average_chunk_words": 168.3497596153846,
+  "short_chunks": 42,
+  "vocabulary_jaccard": 0.8539682539682539,
+  "mean_matched_module_tfidf_cosine": 0.8667046458788951,
+  "candidate_version_change_passages": 167,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "tokenizer_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "embedding_token_limit": 256,
+  "mean_embedding_tokens": 335.1514423076923,
+  "max_embedding_tokens": 785,
+  "chunks_exceeding_token_limit": 668,
+  "chunks_exceeding_token_limit_pct": 80.28846153846153,
+  "source_chunks_sha256": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11"
+}

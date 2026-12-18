@@ -1,0 +1,16 @@
+﻿question_id,category,retrieved_end_to_end_correctness,retrieved_answer_correctness,retrieved_end_to_end_status_accuracy,retrieved_status_accuracy,retrieved_faithfulness,retrieved_hallucinated_response,retrieved_citation_accuracy,retrieved_context_relevance,retrieved_contract_success,retrieved_parsed_response,retrieved_status,retrieved_outcome,retrieved_source_count,retrieved_context_words,retrieved_evidence_coverage,retrieved_complete_evidence,retrieved_prompt_tokens,oracle_end_to_end_correctness,oracle_answer_correctness,oracle_end_to_end_status_accuracy,oracle_status_accuracy,oracle_faithfulness,oracle_hallucinated_response,oracle_citation_accuracy,oracle_context_relevance,oracle_contract_success,oracle_parsed_response,oracle_status,oracle_outcome,oracle_source_count,oracle_context_words,oracle_evidence_coverage,oracle_complete_evidence,oracle_prompt_tokens,correctness_delta,status_delta
+TF01,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.1,1,1,answered,success,10,2000,1.0,1.0,4228,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,973,0.0,0
+TF02,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.2,1,1,answered,success,10,1503,1.0,1.0,3502,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,952,0.0,0
+TF03,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.1,1,1,answered,success,10,1762,1.0,1.0,4080,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,975,0.0,0
+TF04,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.2,1,1,answered,success,10,2000,1.0,1.0,4326,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,1027,0.0,0
+TF05,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.2,1,1,answered,success,10,1669,1.0,1.0,4521,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,129,1.0,1.0,937,0.0,0
+TF06,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.1,1,1,answered,success,10,1481,1.0,1.0,4153,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,1035,0.0,0
+TF07,fully_answerable,0.5,0.5,1,1,1.0,0,1.0,0.1,1,1,answered,success,10,1157,0.0,0.0,2960,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,1014,0.5,0
+TF08,fully_answerable,1.0,1.0,1,1,0.6666666666666666,1,1.0,0.2,1,1,answered,success,10,1878,0.0,0.0,4657,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,970,0.0,0
+TF09,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.1,1,1,answered,success,10,1785,1.0,1.0,4200,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,1016,0.0,0
+TF10,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.1,1,1,answered,success,10,1648,1.0,1.0,3974,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,987,0.0,0
+TF11,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.4,1,1,answered,success,10,1846,1.0,1.0,5081,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,191,1.0,1.0,958,0.0,0
+TF12,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.1,1,1,answered,success,10,1913,1.0,1.0,4755,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,1182,0.0,0
+TF13,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.2,1,1,answered,success,10,1844,1.0,1.0,4035,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,946,0.0,0
+TF14,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.1,1,1,answered,success,10,893,1.0,1.0,2973,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,128,1.0,1.0,1008,0.0,0
+TF15,fully_answerable,1.0,1.0,1,1,1.0,0,1.0,0.3,1,1,answered,success,10,1739,1.0,1.0,5016,1.0,1.0,1,1,1.0,0,1.0,1.0,1,1,answered,success,1,200,1.0,1.0,1122,0.0,0

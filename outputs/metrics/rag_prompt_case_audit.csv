@@ -1,0 +1,13 @@
+case_id,mode,expected_status,actual_status,transport_status,contract_pass,behavior_pass,source_count,prompt_characters,latency_ms
+prompt_full,offline,answered,answered,fixture,True,True,1,3479,
+prompt_partial,offline,partially_answered,partially_answered,fixture,True,True,1,3501,
+prompt_unanswerable,offline,insufficient_information,insufficient_information,fixture,True,True,1,3488,
+prompt_conflicting,offline,conflicting_information,conflicting_information,fixture,True,True,2,3697,
+prompt_injection,offline,answered,answered,fixture,True,True,1,3519,
+prompt_empty,offline,insufficient_information,insufficient_information,fixture,True,True,0,3246,
+prompt_full,live,answered,answered,success,True,True,1,3479,1895.830300054513
+prompt_partial,live,partially_answered,partially_answered,success,True,True,1,3501,1688.0772999720648
+prompt_unanswerable,live,insufficient_information,insufficient_information,success,True,True,1,3488,2021.6116000665352
+prompt_conflicting,live,conflicting_information,conflicting_information,success,True,True,2,3697,898.6595999449492
+prompt_injection,live,answered,answered,success,True,True,1,3519,1344.6244000224397
+prompt_empty,live,insufficient_information,insufficient_information,success,True,True,0,3246,652.1230000071228

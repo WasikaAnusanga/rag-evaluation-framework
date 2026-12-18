@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "output_hashes": {
+    "frozen_snapshot.json": "0fd6fa1dbffb2e4b90ffcd797bdefe479cc0fa5a3176fde199173cdd83d06b2c",
+    "pytest_results.xml": "639de408be49a2fa56b85c8b1b68e8c8effa2ef2d09e5b01372ec76e114adebb",
+    "qa_checks.csv": "4cd5a3484a7e6ddb96cd43a11658c7a11c96752bc545a70af9e826fbb5fa36a5",
+    "qa_report.json": "104d08d2f6a7af238e5340172b86c6a1d110549f67f1abd1846f477ad4fa6dad"
+  }
+}

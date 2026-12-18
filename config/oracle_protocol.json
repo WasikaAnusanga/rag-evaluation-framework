@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "policy": "canonical full chunks; greedy span cover per alternative; choose fewest chunks then words then IDs; union across groups; sorted chunk IDs; no retrieval budget; empty unanswerable control",
+  "scope": "all 60 held-out questions; 45 evidence-backed and 15 empty controls",
+  "input_hashes": {
+    "config/heldout_protocol.json": "54ff61d37fe762d4fec11c08b09b76f2974df6dc06580a2baba6a71497de0cba",
+    "data/processed/document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "data/evaluation/questions.jsonl": "baee97201d7e85754b910e36c7d8a1dd84ee3a64433b9562fe80c377e056124b",
+    "scripts/evaluate_oracle.py": "6e630c9206438b290b8905b7ffde0b7a3741c15bdf1463ffb8e05ebd00d7f2ea",
+    "outputs/rag_runs/test-fully-answerable/manifest.json": "3dd593695866af16b8a92ee0b3610c9ee47a1147123f06ea58cce0251edd076b",
+    "outputs/rag_runs/test-fully-answerable/responses.jsonl": "01fb852dfe956d63d69a14002f1749a8fb92e6b2077a8c8efef2683ad3b2db92",
+    "outputs/rag_runs/test-fully-answerable/summary.csv": "88b2f0abecd345171cd3a13da2a2be36f96785753745087570d6e71415657113",
+    "outputs/generation_evaluation/test-fully-answerable/generation_per_question.csv": "de93a2352e5bb384ab699e6b6a7ba5fd74260971223d8a1a1e9a28a7c2a65b27",
+    "outputs/generation_evaluation/test-fully-answerable/generation_summary.csv": "5800771589c474a74e566a615f5161321e545000453b6d352f0fb1b97d1f0bc0",
+    "outputs/generation_evaluation/test-fully-answerable/generation_status_confusion.csv": "355cb22ea6e89b4d9761b73dd6e7953e197e72300763db81bcaf49b465fc6e67",
+    "outputs/generation_evaluation/test-fully-answerable/retrieval_per_question.csv": "88f36ef6d9b79b28b9a390b9a672c687f488bce9683f17a09347005966c14dc7",
+    "outputs/generation_evaluation/test-fully-answerable/generation_claim_audit.jsonl": "b79a764a827fc43e3b0339fd503a9427c6854c7c82a90c5e914d33a35d8f7823",
+    "outputs/generation_evaluation/test-fully-answerable/generation_review.csv": "3d488d60ae612e5fcb4088e08c9dca199f6f3bebb9af6bb6cb6f60bbd72859f7",
+    "outputs/generation_evaluation/test-fully-answerable/generation_metrics_manifest.json": "c9742aadfc18e726c0b482f5851880831f7ed2a6ff7966d2df707c32999e9aa1",
+    "outputs/rag_runs/test-partially-answerable/manifest.json": "b6813531ebcedf18a46099deea32f0c2c28cd8d89bf60e5d9d3fe525c8555013",
+    "outputs/rag_runs/test-partially-answerable/responses.jsonl": "1a7f5fe1590e8a9189c6c438ad67c43a114f017c7d87ee6e3449259fbbd93226",
+    "outputs/rag_runs/test-partially-answerable/summary.csv": "c2b88f80c08859f55c2b2aa262b752f775504ff9e4b8641c648fe278b8e03c58",
+    "outputs/generation_evaluation/test-partially-answerable/generation_per_question.csv": "08931f53bdec2fa0111bd00186d257b0c71a1db7606b35598d907236ce392069",
+    "outputs/generation_evaluation/test-partially-answerable/generation_summary.csv": "4e3987655ab59f85c6445ff95f4064167a837aede9c1fe1c7b05c29471ed06ea",
+    "outputs/generation_evaluation/test-partially-answerable/generation_status_confusion.csv": "f692c721480e147cfb45035ab395482790831381f9b7d1c22d2735e959ea06ff",
+    "outputs/generation_evaluation/test-partially-answerable/retrieval_per_question.csv": "70780ba4d7fd717b99f963eb8008a97e025b67aeb65071165637efda3bf27c4f",
+    "outputs/generation_evaluation/test-partially-answerable/generation_claim_audit.jsonl": "019ddce3e6b79474cfbf247cf9f0555667c740bbe78db27a26bbc751e092c4c9",
+    "outputs/generation_evaluation/test-partially-answerable/generation_review.csv": "5933ad717e16297415746e6e6aa1061b8b2b554a50f80d14c91947d55b941f5b",
+    "outputs/generation_evaluation/test-partially-answerable/generation_metrics_manifest.json": "a80420b327539d03bc0294a555fd11c7fa2a7058cad5de4166bda2f2b923e0bd",
+    "outputs/rag_runs/test-unanswerable/manifest.json": "c19ea5e036c1728ef9ad8880b7e5056690e9fbdb891c8cda4ae401f08a374949",
+    "outputs/rag_runs/test-unanswerable/responses.jsonl": "6d3f14e890a2d5f4407b94874f497c95653ff1ffde3d9d1faa04bf93107521d6",
+    "outputs/rag_runs/test-unanswerable/summary.csv": "0b1ee00232a0b3230d339102e31535c65d3b8269c46ecf8ee56a224d2848b6b3",
+    "outputs/generation_evaluation/test-unanswerable/generation_per_question.csv": "5629dd24757d98523c795951791e629e9602cdde38b010ba1f709177d1f53e7b",
+    "outputs/generation_evaluation/test-unanswerable/generation_summary.csv": "ad9cee89f4af585ae32c2fbd7fb86dd598b83da79c00bd10a3327823a6e87d17",
+    "outputs/generation_evaluation/test-unanswerable/generation_status_confusion.csv": "f3bfa9a64f2c263da24d50041f4203fe653f8a8f24b3f07e63ea32e65b8fb6a2",
+    "outputs/generation_evaluation/test-unanswerable/retrieval_per_question.csv": "e906d8c9f532b97df7b15830936d935b5b08c940d26e05b82600f7f5f6eeffbb",
+    "outputs/generation_evaluation/test-unanswerable/generation_claim_audit.jsonl": "3b928c5a5738fc2b4f352d2769a8f488040660932ecbf8b5fab7064fee3b8f15",
+    "outputs/generation_evaluation/test-unanswerable/generation_review.csv": "cdaf6cf5238cb97f8354dc43e17601dd263674a2d594b28c0c719080ad62b296",
+    "outputs/generation_evaluation/test-unanswerable/generation_metrics_manifest.json": "9180dd76437fcfe203d11e073a5f177de0dae52692aed4fa56103f3223216e11",
+    "outputs/rag_runs/test-conflicting/manifest.json": "75d71e15f3ebd831fb7371cf7578785ebe9f2d0654b37c6e2ece0cbb066ede29",
+    "outputs/rag_runs/test-conflicting/responses.jsonl": "b8dbf9190ce6c6a5891321957cd1210f1d27ec7689c16beb44fff517d3658bf8",
+    "outputs/rag_runs/test-conflicting/summary.csv": "2e26b850b5a7a95e860bd8a06877419fe20753a5be044caaf2f0f5f4594360a0",
+    "outputs/generation_evaluation/test-conflicting/generation_per_question.csv": "a71b5939efbd0de481b787b0aa98f1cc68b49a83cc06a703ba862d6666bf007e",
+    "outputs/generation_evaluation/test-conflicting/generation_summary.csv": "a5d41276f111da83e6d419a10b1483bffd7f8b8dc0eb9b4b1da9c4e112b0f160",
+    "outputs/generation_evaluation/test-conflicting/generation_status_confusion.csv": "a87e41ee2381536a954e968b44451961468f8444b1fd28740139a8e210fc1ec5",
+    "outputs/generation_evaluation/test-conflicting/retrieval_per_question.csv": "ca616268242c46c5942a2ecb2f83116eaa2dddd964aa3a7888c6b50f41f15310",
+    "outputs/generation_evaluation/test-conflicting/generation_claim_audit.jsonl": "32cba5707bd33f85ede44eefc0b032f2c6a8aba5d5603ad471216c59c7ef12a1",
+    "outputs/generation_evaluation/test-conflicting/generation_review.csv": "a59d81f52f0fc0917e3a3aac69e5f9ffa28eb173a0dd833eb0340ee17160a546",
+    "outputs/generation_evaluation/test-conflicting/generation_metrics_manifest.json": "9ba18c2fa1b6cdd7496c00279f9e60beb2b8338820e3a7ee4bbf4e438cb79fac"
+  },
+  "generation_settings": {
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.0,
+    "max_output_tokens": 1024,
+    "max_retries": 3,
+    "timeout_ms": 120000
+  },
+  "prompt_version": "rag-grounded-v2",
+  "plan": {
+    "TF01": [
+      "py314_queue_c00004"
+    ],
+    "TF02": [
+      "py311_queue_c00006"
+    ],
+    "TF03": [
+      "py311_tempfile_c00001"
+    ],
+    "TF04": [
+      "py314_tempfile_c00006"
+    ],
+    "TF05": [
+      "py314_asyncio_task_c00014"
+    ],
+    "TF06": [
+      "py311_asyncio_task_c00006"
+    ],
+    "TF07": [
+      "py311_sqlite3_c00060"
+    ],
+    "TF08": [
+      "py311_typing_c00001"
+    ],
+    "TF09": [
+      "py311_multiprocessing_c00098"
+    ],
+    "TF10": [
+      "py311_concurrent_futures_c00017"
+    ],
+    "TF11": [
+      "py311_pathlib_c00001"
+    ],
+    "TF12": [
+      "py314_pathlib_c00033"
+    ],
+    "TF13": [
+      "py314_queue_c00009"
+    ],
+    "TF14": [
+      "py314_sqlite3_c00066"
+    ],
+    "TF15": [
+      "py314_asyncio_task_c00030"
+    ],
+    "TP01": [
+      "py311_multiprocessing_c00005"
+    ],
+    "TP02": [
+      "py314_concurrent_futures_c00002"
+    ],
+    "TP03": [
+      "py311_pathlib_c00016"
+    ],
+    "TP04": [
+      "py311_queue_c00006"
+    ],
+    "TP05": [
+      "py314_tempfile_c00013"
+    ],
+    "TP06": [
+      "py314_asyncio_task_c00020"
+    ],
+    "TP07": [
+      "py311_sqlite3_c00059"
+    ],
+    "TP08": [
+      "py314_typing_c00104"
+    ],
+    "TP09": [
+      "py314_multiprocessing_c00038"
+    ],
+    "TP10": [
+      "py311_concurrent_futures_c00013"
+    ],
+    "TP11": [
+      "py314_pathlib_c00023"
+    ],
+    "TP12": [
+      "py311_queue_c00001"
+    ],
+    "TP13": [
+      "py311_tempfile_c00003",
+      "py311_tempfile_c00004"
+    ],
+    "TP14": [
+      "py314_asyncio_task_c00034"
+    ],
+    "TP15": [
+      "py311_sqlite3_c00017"
+    ],
+    "TU01": [],
+    "TU02": [],
+    "TU03": [],
+    "TU04": [],
+    "TU05": [],
+    "TU06": [],
+    "TU07": [],
+    "TU08": [],
+    "TU09": [],
+    "TU10": [],
+    "TU11": [],
+    "TU12": [],
+    "TU13": [],
+    "TU14": [],
+    "TU15": [],
+    "TC01": [
+      "py311_multiprocessing_c00005",
+      "py314_multiprocessing_c00007"
+    ],
+    "TC02": [
+      "py311_multiprocessing_c00071",
+      "py314_multiprocessing_c00081"
+    ],
+    "TC03": [
+      "py311_concurrent_futures_c00007",
+      "py314_concurrent_futures_c00007"
+    ],
+    "TC04": [
+      "py311_concurrent_futures_c00009",
+      "py311_concurrent_futures_c00010",
+      "py314_concurrent_futures_c00013",
+      "py314_concurrent_futures_c00014"
+    ],
+    "TC05": [
+      "py311_concurrent_futures_c00002",
+      "py314_concurrent_futures_c00002"
+    ],
+    "TC06": [
+      "py311_tempfile_c00003",
+      "py314_tempfile_c00003"
+    ],
+    "TC07": [
+      "py311_tempfile_c00005",
+      "py314_tempfile_c00007"
+    ],
+    "TC08": [
+      "py311_pathlib_c00016",
+      "py314_pathlib_c00033"
+    ],
+    "TC09": [
+      "py311_pathlib_c00012",
+      "py314_pathlib_c00014"
+    ],
+    "TC10": [
+      "py311_pathlib_c00016",
+      "py314_pathlib_c00025"
+    ],
+    "TC11": [
+      "py311_pathlib_c00017",
+      "py314_pathlib_c00026"
+    ],
+    "TC12": [
+      "py311_asyncio_task_c00023",
+      "py314_asyncio_task_c00029"
+    ],
+    "TC13": [
+      "py311_asyncio_task_c00006",
+      "py314_asyncio_task_c00006"
+    ],
+    "TC14": [
+      "py311_sqlite3_c00008",
+      "py314_sqlite3_c00009"
+    ],
+    "TC15": [
+      "py311_typing_c00079",
+      "py314_typing_c00098"
+    ]
+  }
+}

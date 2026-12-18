@@ -1,0 +1,16 @@
+﻿question_id,category,outcome,expected_status,response_status,parsed_response,contract_success,source_count,relevant_source_count,empty_context,context_relevance,claim_count,supported_claims,unsupported_claims,contradicted_claims,faithfulness,hallucinated_claim_rate,hallucinated_response,answer_correctness,end_to_end_correctness,citation_count,valid_citation_count,supporting_citation_count,citation_validity,citation_accuracy,claim_citation_coverage,status_accuracy,end_to_end_status_accuracy,abstention,abstention_recall,abstention_precision,over_abstention,evidence_coverage_at_k
+TC01,conflicting,success,conflicting_information,answered,1,1,2,2,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,0,0,0,,,0,1.0
+TC02,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC03,conflicting,success,conflicting_information,answered,1,1,2,2,0,1.0,3,3,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,0,0,0,,,0,1.0
+TC04,conflicting,success,conflicting_information,answered,1,1,4,4,0,1.0,4,4,0,0,1.0,0.0,0,1.0,1.0,4,4,4,1.0,1.0,1.0,0,0,0,,,0,1.0
+TC05,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,3,3,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC06,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC07,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC08,conflicting,success,conflicting_information,answered,1,1,2,2,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,0,0,0,,,0,1.0
+TC09,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC10,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,3,3,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC11,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,4,4,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC12,conflicting,success,conflicting_information,answered,1,1,2,2,0,1.0,3,3,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,0,0,0,,,0,1.0
+TC13,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,3,3,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC14,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,3,3,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0
+TC15,conflicting,success,conflicting_information,conflicting_information,1,1,2,2,0,1.0,2,2,0,0,1.0,0.0,0,1.0,1.0,2,2,2,1.0,1.0,1.0,1,1,0,,,0,1.0

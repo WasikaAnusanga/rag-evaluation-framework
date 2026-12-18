@@ -1,0 +1,33 @@
+{
+  "split": "dev",
+  "questions": 12,
+  "methods": [
+    "tfidf",
+    "semantic_faiss"
+  ],
+  "k_values": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "paired_metric_rows": 480,
+  "failure_rows": 96,
+  "union_rows": 48,
+  "step10_manifest_sha256": "be8881c534c7fa777b1fef43d916d324c10c5aee4143c18aad0b4aa2c885ae32",
+  "output_hashes": {
+    "comparison_paired_metrics.csv": "0de9bcdc0f0b5267c8e03b79bfe1fe8650f208b2d6639b7d31a352987d77fa8c",
+    "comparison_metric_summary.csv": "c1992d75898bf979f25d16b0b4af103acbfaed83bb11fef41974833e742fbd90",
+    "comparison_failure_details.csv": "d109934a5be9b08fb98ecc1d5ad0511dd211b76d2ac95e4ad112762dbc5e905c",
+    "comparison_failure_counts.csv": "c4dbd36427c290f8df0e3c2a0ce5b4890f692d2f4a4f5485b5d491b794946413",
+    "comparison_union_diagnostics.csv": "f81d2d7dbf7202a1e639446f3ba2f1536e94cee52f9443ea84eaa57016ee2f0c",
+    "comparison_query_latency.csv": "94c54dcb10d3cae5fda30230c53528b0b9b4e7db2d138cd4b5588c0e40dbaace",
+    "comparison_efficiency_summary.csv": "202befd09a5250af7e9abd858dae7a2949b78f6b2811afff653b19945e700c41",
+    "comparison_unanswerable_summary.csv": "6359f0166a6200b5b90aa3b2a751930a8cabcc41f427f52b0be6640eb9613a97"
+  },
+  "union_policy": "Unranked deduplicated union of both Top-K lists; up to 2K chunks; diagnostic only.",
+  "latency_policy": "Saved notebook timings; not a controlled repeated benchmark.",
+  "index_size_policy": "Current persisted index files only; excludes model weights, external metadata and embedding artifacts. Prior rankings lack index hashes.",
+  "final_test_loaded": false,
+  "parameters_selected": false
+}

@@ -1,0 +1,16 @@
+﻿question_id,category,outcome,expected_status,response_status,parsed_response,contract_success,source_count,relevant_source_count,empty_context,context_relevance,claim_count,supported_claims,unsupported_claims,contradicted_claims,faithfulness,hallucinated_claim_rate,hallucinated_response,answer_correctness,end_to_end_correctness,citation_count,valid_citation_count,supporting_citation_count,citation_validity,citation_accuracy,claim_citation_coverage,status_accuracy,end_to_end_status_accuracy,abstention,abstention_recall,abstention_precision,over_abstention,evidence_coverage_at_k
+TP01,partially_answerable,success,partially_answered,partially_answered,1,1,10,1,0,0.1,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP02,partially_answerable,success,partially_answered,partially_answered,1,1,10,1,0,0.1,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP03,partially_answerable,success,partially_answered,partially_answered,1,1,10,1,0,0.1,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP04,partially_answerable,success,partially_answered,partially_answered,1,1,10,2,0,0.2,2,2,0,0,1.0,0.0,0,1.0,1.0,3,3,2,1.0,0.6666666666666666,1.0,1,1,0,,,0,1.0
+TP05,partially_answerable,success,partially_answered,partially_answered,1,1,10,2,0,0.2,3,3,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP06,partially_answerable,success,partially_answered,partially_answered,1,1,10,2,0,0.2,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP07,partially_answerable,success,partially_answered,partially_answered,1,1,10,2,0,0.2,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP08,partially_answerable,success,partially_answered,insufficient_information,1,1,10,0,0,0.0,0,0,0,0,,,0,0.0,0.0,0,0,0,,,,0,0,1,,0,1,0.0
+TP09,partially_answerable,success,partially_answered,partially_answered,1,1,10,1,0,0.1,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP10,partially_answerable,success,partially_answered,partially_answered,1,1,10,1,0,0.1,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP11,partially_answerable,success,partially_answered,partially_answered,1,1,10,1,0,0.1,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP12,partially_answerable,success,partially_answered,partially_answered,1,1,10,2,0,0.2,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP13,partially_answerable,success,partially_answered,partially_answered,1,1,10,2,0,0.2,2,2,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP14,partially_answerable,success,partially_answered,partially_answered,1,1,10,1,0,0.1,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,1.0
+TP15,partially_answerable,success,partially_answered,partially_answered,1,1,10,2,0,0.2,1,1,0,0,1.0,0.0,0,1.0,1.0,1,1,1,1.0,1.0,1.0,1,1,0,,,0,0.0

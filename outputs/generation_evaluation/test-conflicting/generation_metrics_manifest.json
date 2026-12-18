@@ -1,0 +1,24 @@
+{
+  "split": "test",
+  "category": "conflicting",
+  "run_id": "test-conflicting",
+  "questions": 15,
+  "final_test_loaded": true,
+  "input_hashes": {
+    "data/evaluation/questions.jsonl": "baee97201d7e85754b910e36c7d8a1dd84ee3a64433b9562fe80c377e056124b",
+    "data/processed/document_chunks.jsonl": "3486495ab8ad11980571fdbf3659f9fa099360b6adf7dc098c4f02dfd6832a11",
+    "config/heldout_protocol.json": "54ff61d37fe762d4fec11c08b09b76f2974df6dc06580a2baba6a71497de0cba",
+    "outputs/rag_runs/test-conflicting/manifest.json": "75d71e15f3ebd831fb7371cf7578785ebe9f2d0654b37c6e2ece0cbb066ede29",
+    "outputs/rag_runs/test-conflicting/responses.jsonl": "b8dbf9190ce6c6a5891321957cd1210f1d27ec7689c16beb44fff517d3658bf8",
+    "outputs/rag_runs/test-conflicting/summary.csv": "2e26b850b5a7a95e860bd8a06877419fe20753a5be044caaf2f0f5f4594360a0"
+  },
+  "output_hashes": {
+    "generation_per_question.csv": "a71b5939efbd0de481b787b0aa98f1cc68b49a83cc06a703ba862d6666bf007e",
+    "generation_summary.csv": "a5d41276f111da83e6d419a10b1483bffd7f8b8dc0eb9b4b1da9c4e112b0f160",
+    "generation_status_confusion.csv": "a87e41ee2381536a954e968b44451961468f8444b1fd28740139a8e210fc1ec5",
+    "retrieval_per_question.csv": "ca616268242c46c5942a2ecb2f83116eaa2dddd964aa3a7888c6b50f41f15310",
+    "generation_claim_audit.jsonl": "32cba5707bd33f85ede44eefc0b032f2c6a8aba5d5603ad471216c59c7ef12a1",
+    "generation_review.csv": "a59d81f52f0fc0917e3a3aac69e5f9ffa28eb173a0dd833eb0340ee17160a546"
+  },
+  "scoring": "Unchanged Step 16 rubric; AI-assisted or human annotations require reviewer verification"
+}

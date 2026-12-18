@@ -1,0 +1,12 @@
+figure,split,description,png,svg
+52_development_retrieval_comparison,development,TF-IDF and FAISS evidence coverage and precision across K.,52_development_retrieval_comparison.png,52_development_retrieval_comparison.svg
+53_development_optimisation_tradeoff,development,"48 configurations; highlights saved selection, not a new optimisation.",53_development_optimisation_tradeoff.png,53_development_optimisation_tradeoff.svg
+54_end_to_end_correctness_comparison,held-out,Held-out end-to-end answer correctness,54_end_to_end_correctness_comparison.png,54_end_to_end_correctness_comparison.svg
+55_end_to_end_status_accuracy_comparison,held-out,Held-out end-to-end status accuracy,55_end_to_end_status_accuracy_comparison.png,55_end_to_end_status_accuracy_comparison.svg
+56_generation_quality_overview,held-out,Macro and pooled metrics as labelled; lower hallucination and over-abstention are better.,56_generation_quality_overview.png,56_generation_quality_overview.svg
+57_retrieved_status_confusion,held-out,Raw parsed statuses; absent responses retained as no response.,57_retrieved_status_confusion.png,57_retrieved_status_confusion.svg
+58_oracle_status_confusion,held-out,Raw parsed statuses; absent responses retained as no response.,58_oracle_status_confusion.png,58_oracle_status_confusion.svg
+59_evidence_coverage_comparison,held-out,"Oracle coverage is all supplied context, not budget-matched Top-K.",59_evidence_coverage_comparison.png,59_evidence_coverage_comparison.svg
+60_failure_rate_comparison,held-out,Overlapping question-level indicators; not additive.,60_failure_rate_comparison.png,60_failure_rate_comparison.svg
+61_context_size_comparison,held-out,"Context size is descriptive, not a budget-matched benchmark.",61_context_size_comparison.png,61_context_size_comparison.svg
+62_paired_correctness_changes,held-out,All 60 paired end-to-end correctness deltas; percentage-point scale.,62_paired_correctness_changes.png,62_paired_correctness_changes.svg
